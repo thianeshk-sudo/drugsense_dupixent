@@ -1,4 +1,4 @@
-import json
+import re
 from pathlib import Path
 from langchain_core.messages import HumanMessage
 from langgraph.graph import StateGraph, END
@@ -22,6 +22,15 @@ def get_last_human_message(messages: list) -> str:
     return ""
 
 
+def extract_xml_content(text: str, tag: str) -> str:
+    """Extract content between XML tags."""
+    pattern = f"<{tag}>(.*?)</{tag}>"
+    match = re.search(pattern, text, re.DOTALL)
+    if match:
+        return match.group(1).strip()
+    return ""
+
+
 async def retrieval_node(state: AgentState) -> dict:
     """Extract relevant information from knowledge base using LLM."""
     model = get_model("retrieval")
@@ -39,30 +48,36 @@ async def retrieval_node(state: AgentState) -> dict:
     )
 
     response = await model.ainvoke([HumanMessage(content=prompt)])
+    content = response.content
 
-    # Parse JSON response
-    try:
-        content = response.content
-        if "```json" in content:
-            content = content.split("```json")[1].split("```")[0]
-        elif "```" in content:
-            content = content.split("```")[1].split("```")[0]
+    # Parse XML response
+    identified_similarities = extract_xml_content(content, "identified_similarities")
+    retrieved_facets = extract_xml_content(content, "retrieved_facets")
+    verified_content = extract_xml_content(content, "verified_content")
+    suggested_topics_str = extract_xml_content(content, "suggested_secondary_topics")
 
-        result = json.loads(content.strip())
+    # Convert pipe-separated topics to list
+    suggested_secondary_topics = [
+        topic.strip()
+        for topic in suggested_topics_str.split("|")
+        if topic.strip()
+    ] if suggested_topics_str else []
 
+    # Fallback if XML parsing fails
+    if not verified_content:
         return {
-            "identified_similarities": result.get("identified_similarities", []),
-            "retrieved_facets": result.get("retrieved_facets", ""),
-            "verified_content": result.get("verified_content", ""),
-            "suggested_secondary_topics": result.get("suggested_secondary_topics", []),
-        }
-    except json.JSONDecodeError:
-        return {
-            "identified_similarities": [current_query],
-            "retrieved_facets": response.content,
-            "verified_content": response.content,
+            "identified_similarities": current_query,
+            "retrieved_facets": "",
+            "verified_content": content,
             "suggested_secondary_topics": [],
         }
+
+    return {
+        "identified_similarities": identified_similarities,
+        "retrieved_facets": retrieved_facets,
+        "verified_content": verified_content,
+        "suggested_secondary_topics": suggested_secondary_topics,
+    }
 
 
 def build_retrieval_graph() -> StateGraph:

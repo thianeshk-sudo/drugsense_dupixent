@@ -8,9 +8,9 @@ class AgentState(TypedDict):
     messages: Annotated[List[AnyMessage], add_messages]
 
     # Retrieval outputs (3 categories for "Here's what I've gathered" UI)
-    identified_similarities: List[str]  # Keywords/concepts matched
-    retrieved_facets: str               # Retrieved content related to user intent
-    verified_content: str               # Verified and constructed answer content
+    identified_similarities: str   # Query enrichment - comma-separated terms
+    retrieved_facets: str          # Markdown - retrieved content related to user intent
+    verified_content: str          # Markdown - verified and constructed answer content
 
     # Secondary topics for answer generation
     suggested_secondary_topics: List[str]
