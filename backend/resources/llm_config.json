@@ -1,0 +1,19 @@
+{
+  "models": {
+    "retrieval": {
+      "model_name": "claude-haiku-primary",
+      "temperature": 0.0,
+      "max_tokens": 4096
+    },
+    "answer": {
+      "model_name": "claude-haiku-primary",
+      "temperature": 0.3,
+      "max_tokens": 4096
+    },
+    "followup": {
+      "model_name": "claude-haiku-primary",
+      "temperature": 0.5,
+      "max_tokens": 1024
+    }
+  }
+}

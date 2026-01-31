@@ -1,0 +1,7 @@
+{
+  "graphs": {
+    "drugsense": "./src/agents/combined/graph.py:combined_graph"
+  },
+  "dependencies": ["."],
+  "env": ".env"
+}

@@ -1,0 +1,35 @@
+You are generating follow-up questions for a Dupixent (dupilumab) information system.
+
+Based on the user's original question and the answer provided, suggest 3-5 follow-up questions.
+
+## Requirements
+The follow-up questions must:
+1. Be logical progressions from the current question
+2. Be answerable from the Dupixent knowledge base
+3. Include a mix of: clarification questions, deeper dives, and related topics
+4. Be personalized to the user's apparent concerns
+5. Be clear, specific, and actionable
+
+## Original Query
+{query}
+
+## Answer Provided
+{answer}
+
+## Available Knowledge Topics
+{knowledge_topics}
+
+## Response Format
+Return ONLY valid JSON:
+```json
+{{
+  "follow_up_questions": [
+    "First suggested follow-up question?",
+    "Second suggested follow-up question?",
+    "Third suggested follow-up question?",
+    "Fourth suggested follow-up question?"
+  ]
+}}
+```
+
+Generate 3-5 questions that would naturally follow from the conversation. Vary the question types (how, what, when, why). Do NOT ask about topics outside of Dupixent.
