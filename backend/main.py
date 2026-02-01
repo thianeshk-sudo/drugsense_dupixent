@@ -1,10 +1,11 @@
 import json
+import os
 import uuid
 import asyncio
 from typing import AsyncGenerator, Optional
 from datetime import datetime
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Header, HTTPException, Depends
 from fastapi.responses import StreamingResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
@@ -30,6 +31,27 @@ stateful_graph = create_combined_graph_with_checkpointer(checkpointer)
 
 # Stateless graph (without checkpointer) for middleware-managed sessions
 stateless_graph = build_combined_graph().compile()
+
+
+# ============== API Key Validation ==============
+
+async def verify_api_key(x_api_key: str = Header(..., alias="x-api-key")):
+    """Validate the X-API-KEY header against the environment variable."""
+    expected_api_key = os.getenv("X_API_KEY")
+
+    if not expected_api_key:
+        raise HTTPException(
+            status_code=500,
+            detail="Server configuration error: API key not configured"
+        )
+
+    if x_api_key != expected_api_key:
+        raise HTTPException(
+            status_code=401,
+            detail="Invalid API key"
+        )
+
+    return x_api_key
 
 
 # ============== Pydantic Models ==============
@@ -143,7 +165,7 @@ async def stateless_stream_generator(request: StatelessRequest) -> AsyncGenerato
 
 
 @app.post("/v1/stateless/chat/completions")
-async def stateless_chat_completions(request: StatelessRequest):
+async def stateless_chat_completions(request: StatelessRequest, api_key: str = Depends(verify_api_key)):
     """Stateless streaming endpoint - session managed by middleware."""
 
     # Handle dummy response for testing
@@ -180,7 +202,7 @@ async def stateless_chat_completions(request: StatelessRequest):
 
 
 @app.post("/v1/stateless/chat")
-async def stateless_chat(request: StatelessRequest) -> StatelessResponse:
+async def stateless_chat(request: StatelessRequest, api_key: str = Depends(verify_api_key)) -> StatelessResponse:
     """Stateless non-streaming endpoint - session managed by middleware."""
 
     # Handle dummy response
@@ -294,7 +316,7 @@ async def stateful_stream_generator(request: ChatRequest) -> AsyncGenerator[str,
 
 
 @app.post("/v1/chat/completions")
-async def chat_completions(request: ChatRequest):
+async def chat_completions(request: ChatRequest, api_key: str = Depends(verify_api_key)):
     """Stateful streaming endpoint with checkpointer."""
     return StreamingResponse(
         stateful_stream_generator(request),
@@ -308,7 +330,7 @@ async def chat_completions(request: ChatRequest):
 
 
 @app.post("/v1/chat")
-async def chat(request: ChatRequest) -> ChatResponse:
+async def chat(request: ChatRequest, api_key: str = Depends(verify_api_key)) -> ChatResponse:
     """Stateful non-streaming endpoint with checkpointer."""
     thread_id = request.thread_id or str(uuid.uuid4())
 
