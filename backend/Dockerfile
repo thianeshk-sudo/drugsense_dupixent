@@ -33,6 +33,6 @@ ENV PORT=8000
 HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
     CMD curl -f http://localhost:${PORT}/health || exit 1
 
-# Run the application with uvicorn
+# Run the application with uvicorn using uv
 # Cloud Run sets the PORT environment variable
-CMD uvicorn main:app --host 0.0.0.0 --port ${PORT}
+CMD uv run uvicorn main:app --host 0.0.0.0 --port ${PORT}
