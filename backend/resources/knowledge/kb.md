@@ -69,21 +69,24 @@ The recommended dosage of DUPIXENT for adult patients is an initial dose of 600 
 300 mg injections), followed by 300 mg given every 2 weeks (Q2W).  
 **Dosage in Pediatric Patients 6 Months to 5 Years of Age**  
 The recommended dosage of DUPIXENT for pediatric patients 6 months to 5 years of age is  
-specified in   
-Dosage of DUPIXENT in Pediatric Patients 6 Months to 5 Years of Age with  
+specified in Dosage of DUPIXENT in Pediatric Patients 6 Months to 5 Years of Age with  
 Atopic Dermatitis  
-Body Weight Initiala and Subsequent Dosage  
-5 to less than 15 kg 200 mg (one 200 mg injection) every 4 weeks (Q4W)  
-15 to less than 30 kg 300 mg (one 300 mg injection) every 4 weeks (Q4W) a For pediatric patients 6 months to 5 years of age with AD, no initial loading dose is recommended.  
+Body Weight Initiala and Subsequent Dosage
+
+* 5 to less than 15 kg 200 mg (one 200 mg injection) every 4 weeks (Q4W)  
+* 15 to less than 30 kg 300 mg (one 300 mg injection) every 4 weeks (Q4W) a   
+* For pediatric patients 6 months to 5 years of age with AD, no initial loading dose is recommended.
+
 **Dosage in Pediatric Patients 6 Years of Age and Older**  
 The recommended dosage of DUPIXENT for pediatric patients 6 years of age and older is  
 specified  
-Dosage of DUPIXENT in Pediatric Patients 6 Years of Age and Older with  
-Atopic Dermatitis  
-Body Weight Initial Loading Dose Subsequent Dosage  
-15 to less than 30 kg 600 mg (two 300 mg injections) 300 mg every 4 weeks (Q4W)  
-30 to less than 60 kg 400 mg (two 200 mg injections) 200 mg every 2 weeks (Q2W)  
-60 kg or more 600 mg (two 300 mg injections) 300 mg every 2 weeks (Q2W)  
+Dosage of DUPIXENT in Pediatric Patients 6 Years of Age and Older with Atopic Dermatitis  
+Body Weight Initial Loading Dose Subsequent Dosage
+
+* 15 to less than 30 kg 600 mg (two 300 mg injections) 300 mg every 4 weeks (Q4W)  
+* 30 to less than 60 kg 400 mg (two 200 mg injections) 200 mg every 2 weeks (Q2W)  
+* 60 kg or more 600 mg (two 300 mg injections) 300 mg every 2 weeks (Q2W)
+
 Concomitant Topical Therapies  
 DUPIXENT can be used with or without topical corticosteroids. Topical calcineurin inhibitors  
 may be used, but should be reserved for problem areas only, such as the face, neck, intertriginous and genital areas.
@@ -198,7 +201,8 @@ Hypersensitivity reactions, including anaphylaxis, acute generalized exanthemato
 rash, erythema nodosum and erythema multiforme have been reported. A case of AGEP was  
 reported in an adult subject who participated in the bullous pemphigoid development program. If  
 a clinically significant hypersensitivity reaction occurs, institute appropriate therapy and  
-discontinue DUPIXENT \[see Adverse Reactions (6.1, 6.2) and Clinical Pharmacology (12.6)\].  
+discontinue DUPIXENT \[see Adverse Reactions (6.1, 6.2) and Clinical Pharmacology (12.6)\].
+
 **5.2 Conjunctivitis and Keratitis**  
 Conjunctivitis and keratitis adverse reactions have been reported in clinical trials \[see Adverse  
 Reactions (6.1)\].  
@@ -303,7 +307,7 @@ Because clinical trials are conducted under widely varying conditions, adverse r
 observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials  
 of another drug and may not reflect the rates observed in practice.
 
-**Atopic Dermatitis**  
+**6.11 Clinical Trial Experiences for Patients with Atopic Dermatitis**  
 **Adults with Atopic Dermatitis**  
 Three randomized, double-blind, placebo-controlled, multicenter trials (SOLO 1, SOLO 2, and  
 CHRONOS) and one dose-ranging trial (AD-1021) evaluated the safety of DUPIXENT in  
@@ -327,25 +331,22 @@ that occurred at a rate of at least 1% in the DUPIXENT 300 mg Q2W monotherapy gr
 in the DUPIXENT \+ TCS group, all at a higher rate than in their respective comparator groups  
 during the first 16 weeks of treatment.
 
-Adverse Reactions Occurring in ≥1% of the DUPIXENT Monotherapy  
-Group or the DUPIXENT \+ TCS Group in the Atopic Dermatitis Trials  
-through Week 16:  
+Adverse Reactions Occurring in ≥1% of the DUPIXENT Monotherapy Group or the DUPIXENT \+ TCS Group in the Atopic Dermatitis Trials through Week 16:  
 Research explains which side effects were most commonly seen in people with atopic dermatitis who were treated with Dupixent, either alone or together with topical corticosteroids (TCS), during clinical trials lasting up to 16 weeks. The table compares four groups: Dupixent alone, placebo alone, Dupixent plus TCS, and placebo plus TCS. For each side effect, it shows how many patients experienced it and the percentage affected, helping readers understand how often these reactions occurred with Dupixent compared to placebo. Only side effects affecting at least 1% of patients are included, so the focus is on reactions that are relatively common.  
 Overall, it  shows that Dupixent is most commonly associated with injection-site reactions and eye-related symptoms, such as conjunctivitis (eye redness or irritation), eyelid inflammation (blepharitis), eye itching, keratitis (corneal inflammation), and dry eyes. These eye-related effects occurred more often in patients receiving Dupixent than in those receiving placebo, whether Dupixent was used alone or with TCS. Conjunctivitis was the most frequent eye problem, affecting around one in ten patients on Dupixent. Some herpes-related infections, including oral herpes and other herpes simplex infections, were also slightly more common with Dupixent but remained uncommon overall. Importantly, the table suggests that while these side effects can occur, most affected only a small proportion of patients, and the overall safety profile of Dupixent was similar whether it was used alone or alongside topical corticosteroids.
 
-**Safety through Week 52 (CHRONOS)**  
+Safety through Week 52 (CHRONOS)  
 In the DUPIXENT with concomitant TCS trial (CHRONOS) through Week 52, the proportion of  
 subjects who discontinued treatment because of adverse events was 1.8% in DUPIXENT 300 mg Q2W \+ TCS group and 7.6% in the placebo \+ TCS group. Two subjects discontinued  
 DUPIXENT because of adverse reactions: atopic dermatitis (1 subject) and exfoliative dermatitis  
 (1 subject).  
-The safety profile of DUPIXENT \+ TCS through Week 52 was generally consistent with the  
-safety profile observed at Week 16\.
+The safety profile of DUPIXENT \+ TCS through Week 52 was generally consistent with the safety profile observed at Week 16\.
 
 Safety through 260 Weeks (AD-1225)  
 The long-term safety profile observed in this trial through 260 weeks was generally consistent  
 with the safety profile of DUPIXENT observed in controlled studies.
 
-Pediatric Subjects 12 Years of Age and Older with Atopic Dermatitis  
+**Pediatric Subjects 12 Years of Age and Older with Atopic Dermatitis**  
 The safety of DUPIXENT was assessed in a trial of 250 pediatric subjects 12 years of age and  
 older with moderate-to-severe AD (AD-1526). The safety profile of DUPIXENT in these  
 subjects through Week 16 was similar to the safety profile seen in adults with AD.  
@@ -356,7 +357,7 @@ DUPIXENT in subjects followed through Week 52 was similar to the safety profile 
 Week 16 in AD-1526. The long-term safety profile of DUPIXENT observed in pediatric subjects  
 12 years of age and older was consistent with that seen in adults with AD.
 
-Pediatric Subjects 6 to 11 Years of Age with Atopic Dermatitis  
+**Pediatric Subjects 6 to 11 Years of Age with Atopic Dermatitis**  
 The safety of DUPIXENT with concomitant TCS was assessed in a trial of 367 pediatric subjects  
 6 to 11 years of age with severe AD (AD-1652). The safety profile of DUPIXENT \+ TCS in  
 these subjects through Week 16 was similar to the safety profile from trials in adult and pediatric  
@@ -369,7 +370,7 @@ similar to the safety profile observed through Week 16 in AD-1652. The long-term
 of DUPIXENT ± TCS observed in pediatric subjects 6 to 11 years of age was consistent with  
 that seen in adult and pediatric subjects 12 years of age and older with AD.
 
-Pediatric Subjects 6 Months to 5 Years of Age with Atopic Dermatitis  
+**Pediatric Subjects 6 Months to 5 Years of Age with Atopic Dermatitis**  
 The safety of DUPIXENT with concomitant TCS was assessed in a trial of 161 pediatric subjects  
 6 months to 5 years of age with moderate-to-severe AD (AD-1539). The safety profile of  
 DUPIXENT \+ TCS in these subjects through Week 16 was similar to the safety profile from  
@@ -391,17 +392,16 @@ subjects received placebo. DUPIXENT-treated subjects received the recommended do
 DUPIXENT in these subjects through Week 16 was consistent with the safety profile from  
 studies in adult and pediatric subjects 6 months of age and older with moderate-to-severe AD.
 
-Asthma  
-Adults and Pediatric Subjects 12 Years of Age and Older with Asthma  
+---
+
+**6.12 Clinical Trial Experiences for Patients with Asthma**  
+**Adults and Pediatric Subjects 12 Years of Age and Older with Asthma**  
 A total of 2888 adult and pediatric subjects 12 to 17 years of age with moderate-to-severe asthma (AS) were evaluated in 3 randomized, placebo-controlled, multicenter trials of 24 to 52 weeks duration (DRI12544, QUEST, and VENTURE). Of these, 2678 had a history of 1 or more severe exacerbations in the year prior to enrollment despite regular use of medium to high-dose inhaled corticosteroids plus an additional controller(s) (DRI12544 and QUEST). A total of 210 subjects with oral corticosteroid-dependent asthma receiving high-dose inhaled corticosteroids plus up to two additional controllers were enrolled (VENTURE). The safety population (DRI12544 and QUEST) was 12-87 years of age, of which 63% were female, and 82% were White. DUPIXENT 200 mg or 300 mg was administered subcutaneously Q2W, following an initial dose of 400 mg or 600 mg, respectively.  
 In DRI12544 and QUEST, the proportion of subjects who discontinued treatment due to adverse  
 events was 4% of the placebo group, 3% of the DUPIXENT 200 mg Q2W group, and 6% of the  
 DUPIXENT 300 mg Q2W group.  
-Table 8 summarizes the adverse reactions that occurred at a rate of at least 1% in subjects treated with DUPIXENT and at a higher rate than in their respective comparator groups in DRI12544  
-and QUEST.  
-Table 8: Adverse Reactions Occurring in ≥1% of Adult and Pediatric Subjects 12  
-Years of Age and Older with Asthma in the DUPIXENT Groups in  
-DRI12544 and QUEST and Greater than Placebo (6 Month Safety Pool)  
+Table 8 summarizes the adverse reactions that occurred at a rate of at least 1% in subjects treated with DUPIXENT and at a higher rate than in their respective comparator groups in DRI12544 and QUEST.  
+Table 8: Adverse Reactions Occurring in ≥1% of Adult and Pediatric Subjects 12 Years of Age and Older with Asthma in the DUPIXENT Groups in DRI12544 and QUEST and Greater than Placebo (6 Month Safety Pool)  
 The data describes the common side effects reported over a 6-month period in patients treated with DUPIXENT in the DRI12544 and QUEST clinical studies, compared with patients who received a placebo. Only reactions occurring in at least 1% of patients and more frequently than placebo are included. Two DUPIXENT dosing regimens are represented—200 mg every two weeks and 300 mg every two weeks—allowing a comparison of how often certain reactions occurred at different doses versus no active treatment.
 
 Across both DUPIXENT doses, injection-site reactions were the most commonly reported side effect and occurred noticeably more often than with placebo. These reactions included symptoms such as redness, swelling, itching, pain, or inflammation at the injection site. Oropharyngeal pain (discomfort or pain in the throat) was reported infrequently and at similar low rates across DUPIXENT and placebo groups. Eosinophilia, defined as an increase in blood eosinophil levels, was observed slightly more often in patients receiving DUPIXENT than placebo; however, none of these cases met criteria for serious eosinophilic conditions. Overall, the data highlights that while certain side effects—particularly injection-site reactions—were more common with DUPIXENT, most adverse reactions were reported in a small proportion of patients during the 6-month treatment period.
@@ -421,7 +421,9 @@ subjects) in the DUPIXENT group and none in the placebo group. There was one cas
 ascariasis in the DUPIXENT group. All helminth infection cases were mild to moderate and  
 subjects recovered with anti-helminth treatment without DUPIXENT treatment discontinuation.
 
-**Chronic Rhinosinusitis with Nasal Polyps**  
+---
+
+**6.13 Clinical Trial Experiences for Patients with Chronic Rhinosinusitis with Nasal Polyps**  
 A total of 722 adult subjects with chronic rhinosinusitis with nasal polyps (CRSwNP) were  
 evaluated in 2 randomized, placebo-controlled, multicenter trials of 24 to 52 weeks duration  
 (SINUS-24 and SINUS-52). The safety pool consisted of data from the first 24 weeks of  
@@ -430,9 +432,7 @@ In the safety pool, the proportion of adult subjects who discontinued treatment 
 events was 5% of the placebo group and 2% of the DUPIXENT 300 mg Q2W group.  
 Table 9 summarizes the adverse reactions that occurred at a rate of at least 1% in adult subjects treated with DUPIXENT and at a higher rate than in their respective comparator group in SINUS-24 and SINUS-52.
 
-Adverse Reactions Occurring in ≥1% of Adult Subjects with CRSwNP in the  
-DUPIXENT Group in SINUS-24 and SINUS-52 and Greater than Placebo  
-(24-Week Safety Pool):   
+Adverse Reactions Occurring in ≥1% of Adult Subjects with CRSwNP in the DUPIXENT Group in SINUS-24 and SINUS-52 and Greater than Placebo (24-Week Safety Pool):   
 Research shows most common side effects (occurring in at least 1% of patients) seen in people treated with Dupixent compared with placebo in two clinical trials called SINUS-24 and SINUS-52, which studied patients over a 24-week period. It focuses only on side effects that were more frequent with Dupixent than placebo, helping highlight reactions that may be linked to the medication rather than chance. The table shows how many patients experienced each side effect and the percentage affected in both groups.
 
 Overall, it  shows that injection-site reactions were the most common side effect with Dupixent, affecting about 6% of patients, compared with 4% on placebo. Eye-related problems (conjunctivitis) occurred more often with Dupixent (2%) than placebo (1%), though they were still relatively uncommon. Other reported side effects included joint pain (arthralgia), gastritis, insomnia, increased eosinophil levels, and toothache, each affecting a small percentage of patients. These reactions were generally mild and occurred in only a small fraction of patients, indicating that while Dupixent can cause certain side effects, most patients did not experience significant adverse reactions during the study period.
@@ -440,7 +440,9 @@ Overall, it  shows that injection-site reactions were the most common side effec
 The safety profile of DUPIXENT through Week 52 was generally consistent with the safety  
 profile observed at Week 24\.
 
-**Eosinophilic Esophagitis**  
+---
+
+**6.14 Clinical Trial Experiences for Patients with Eosinophilic Esophagitis**  
 Adults and Pediatric Subjects 12 Years of Age and Older with EoE  
 A total of 239 adult and pediatric subjects 12 years of age and older, weighing at least 40 kg,  
 with EoE were evaluated in a randomized, double-blind, parallel-group, multicenter, placebocontrolled trial, including two 24-week treatment periods (Study EoE-1 Parts A and B) and received either DUPIXENT 300 mg QW or placebo \[see Clinical Studies (14.4)\].  
@@ -471,7 +473,9 @@ The safety profile of DUPIXENT through Week 16 of Study EoE-2 Part A was general
 to the safety profile in adult and pediatric subjects 12 years of age and older with EoE. In Part B,  
 a helminth infection was reported in one DUPIXENT-treated subject.
 
-**Prurigo Nodularis**  
+---
+
+**6.15 Clinical Trial Experiences for Patients with Prurigo Nodularis**  
 A total of 309 adult subjects with prurigo nodularis (PN) were evaluated in two 24-week  
 randomized, double-blind, placebo-controlled, multicenter trials (PRIME and PRIME2) \[see  
 Clinical Studies (14.5)\]. The safety pool included data from the 24-week treatment and 12-week  
@@ -486,22 +490,19 @@ Table 11 summarizes the adverse reactions that occurred at a rate of at least 2%
 treated with DUPIXENT and at a higher rate than in their respective comparator group in  
 PRIME and PRIME2.
 
-Table 11: Adverse Reactions Occurring in ≥2% of Adult Subjects with PN in the  
-DUPIXENT Group in PRIME and PRIME2 and Greater than Placebo  
-Adverse Reaction PRIME and PRIME2:   
-Research evaluates the safety profile of Dupixent in adults with prurigo nodularis (PN) based on data from the PRIME and PRIME2 clinical studies, focusing on adverse reactions that occurred in at least 2% of patients and more often than with placebo. Participants received Dupixent 300 mg every two weeks or placebo, allowing a comparison of commonly reported side effects during treatment.
+Table 11: Adverse Reactions Occurring in ≥2% of Adult Subjects with PN in the DUPIXENT Group in PRIME and PRIME2 and Greater than Placebo Adverse Reaction PRIME and PRIME2:   
+Research evaluates the safety profile of Dupixent in adults with prurigo nodularis (PN) based on data from the PRIME and PRIME2 clinical studies, focusing on adverse reactions that occurred in at least 2% of patients and more often than with placebo. Participants received Dupixent 300 mg every two weeks or placebo, allowing a comparison of commonly reported side effects during treatment. The findings show that several reactions were reported more frequently in patients treated with Dupixent than in those receiving placebo. These included nasopharyngitis (such as sore throat or upper respiratory symptoms), eye-related inflammation like conjunctivitis, herpes-related infections, dizziness, muscle-related pain, and diarrhea. Although these events occurred more often with Dupixent, they affected a small proportion of patients overall, and most were typical of reactions seen with immune-modulating therapies. Overall, the data outlines the most common side effects observed in adults with prurigo nodularis treated with Dupixent and provides context for understanding its safety profile compared with placebo.
 
-The findings show that several reactions were reported more frequently in patients treated with Dupixent than in those receiving placebo. These included nasopharyngitis (such as sore throat or upper respiratory symptoms), eye-related inflammation like conjunctivitis, herpes-related infections, dizziness, muscle-related pain, and diarrhea. Although these events occurred more often with Dupixent, they affected a small proportion of patients overall, and most were typical of reactions seen with immune-modulating therapies. Overall, the data outlines the most common side effects observed in adults with prurigo nodularis treated with Dupixent and provides context for understanding its safety profile compared with placebo.
+---
 
-**Chronic Obstructive Pulmonary Disease**  
+**6.16 Clinical Trial Experiences for Patients with Chronic Obstructive Pulmonary Disease**  
 A total of 1874 adult subjects with inadequately controlled chronic obstructive pulmonary  
-disease (COPD) and an eosinophilic phenotype were evaluated in two randomized, double-blind, multicenter, parallel-group, placebo-controlled trials with a 52-week treatment period (BOREAS and NOTUS) \[see Clinical Studies (14.6)\]. Of those randomized, 1872 subjects received at least one dose of DUPIXENT 300 mg or placebo subcutaneously every 2 weeks (Q2W). The safety of DUPIXENT was assessed in the pooled safety population from BOREAS and NOTUS, which consisted of 938 adult subjects treated with DUPIXENT. Of the subjects treated with DUPIXENT, 98% utilized inhaled triple therapy at baseline (comprising of an inhaled corticosteroid, long-acting beta-agonist, and long-acting muscarinic antagonist), and 97% had chronic bronchitis.
-
+disease (COPD) and an eosinophilic phenotype were evaluated in two randomized, double-blind, multicenter, parallel-group, placebo-controlled trials with a 52-week treatment period (BOREAS and NOTUS) \[see Clinical Studies (14.6)\]. Of those randomized, 1872 subjects received at least one dose of DUPIXENT 300 mg or placebo subcutaneously every 2 weeks (Q2W). The safety of DUPIXENT was assessed in the pooled safety population from BOREAS and NOTUS, which consisted of 938 adult subjects treated with DUPIXENT. Of the subjects treated with DUPIXENT, 98% utilized inhaled triple therapy at baseline (comprising of an inhaled corticosteroid, long-acting beta-agonist, and long-acting muscarinic antagonist), and 97% had chronic bronchitis.  
 Table 12 summarizes the adverse reactions that occurred in at least 2% of subjects treated with  
 DUPIXENT and at a higher rate than placebo in BOREAS and NOTUS trials.  
 Table 12: Adverse Reactions That Occurred in ≥2% of Adult Subjects with COPD  
 Treated with DUPIXENT in BOREAS and NOTUS Trials (Pooled Safety  
-Population) and Greater than Placebo  
+Population) and Greater than Placebo:   
 Research  presents safety data from the BOREAS and NOTUS clinical trials, which evaluated DUPIXENT in adult patients with chronic obstructive pulmonary disease (COPD). The table specifically shows adverse reactions that occurred in at least 2% of DUPIXENT-treated patients in the pooled safety population and at a higher rate than in the placebo group. This type of safety analysis is standard in clinical trials to identify potential side effects associated with a treatment. The pooled analysis combined data from both trials, with 938 patients receiving DUPIXENT 300 mg every 2 weeks (Q2W) and 934 patients receiving placebo, providing a robust safety database for detecting even relatively uncommon adverse events.  
 The most common adverse reaction in DUPIXENT-treated patients was viral infection, occurring in 133 patients (14.2%) compared to 115 patients (12.3%) in the placebo group—a small difference of less than 2 percentage points, suggesting only a modest increase in viral infection risk. Headache was reported in 73 patients (7.8%) on DUPIXENT versus 62 (6.6%) on placebo. Nasopharyngitis (common cold symptoms) occurred at similar rates: 73 patients (7.8%) with DUPIXENT and 69 (7.4%) with placebo. Back pain was reported by 42 patients (4.5%) on DUPIXENT compared to 29 (3.1%) on placebo. Diarrhea occurred in 35 patients (3.7%) versus 30 (3.2%) on placebo, and arthralgia (joint pain) in 29 (3.1%) versus 25 (2.7%)—both showing minimal differences. Urinary tract infections were more notable, with 28 patients (3.0%) in the DUPIXENT group versus 18 (1.9%) in placebo. Local administration reactions (reactions at the injection site) occurred in 26 patients (2.8%) on DUPIXENT compared to only 6 (0.6%) on placebo, which is expected with any subcutaneous injectable medication. Injection site reactions specifically were reported by 11 patients (1.2%) versus 2 (0.2%).  
 Several other adverse reactions showed small increases with DUPIXENT: rhinitis in 24 patients (2.6%) versus 17 (1.8%), eosinophilia in 22 (2.3%) versus 7 (0.7%), toothache in 20 (2.1%) versus 11 (1.2%), and gastritis in 19 (2.0%) versus 7 (0.7%). The eosinophilia finding is particularly notable and is explained in the footnote: it was defined as blood eosinophil counts of 3,000 cells/mcL or higher, or cases deemed by investigators to be adverse events. Importantly, the footnote clarifies that none of these eosinophilia cases met criteria for serious eosinophilic conditions, suggesting these were transient, asymptomatic elevations in eosinophil counts that did not lead to clinical consequences. Overall, the safety profile shown in this table is quite favorable—most adverse reactions occurred at rates only slightly higher than placebo, and the types of events reported (viral infections, headaches, cold symptoms, injection site reactions) are generally mild and self-limiting. The absence of major safety signals and the relatively small differences from placebo across most adverse reaction categories suggest that DUPIXENT is generally well-tolerated in COPD patients, with a safety profile consistent with what has been observed in other indications like asthma and atopic dermatitis.
@@ -512,7 +513,9 @@ group compared to 1 subject (0.1%) in the placebo group. Among these subjects, s
 cholecystitis was reported in 4 (0.4%) of the DUPIXENT group compared with 0% of the  
 placebo group.
 
-**Chronic Spontaneous Urticaria**  
+---
+
+**6.17 Clinical Trial Experiences for Patients with Chronic Spontaneous Urticaria**  
 The pooled safety data below reflects the safety of DUPIXENT in adult and pediatric subjects 12  
 years of age and older with chronic spontaneous urticaria (CSU) who remain symptomatic  
 despite H1 antihistamine treatment. A total of 392 adult and pediatric subjects 12 years of age  
@@ -521,19 +524,18 @@ multicenter, placebo-controlled, studies, Study A, B, and C, conducted under a m
 (CUPID) for 36 weeks \[see Clinical Studies (14.7)\]. The pooled safety population received an  
 initial dose of DUPIXENT 600 mg or 400 mg, followed by DUPIXENT 300 mg or 200 mg,  
 respectively, or matching placebo, administered subcutaneously every 2 weeks (Q2W) \[see  
-Dosage and Administration (2.9)\].
-
+Dosage and Administration (2.9)\].  
 Table 13 summarizes the adverse reactions that occurred in at least 2% in subjects treated with  
 DUPIXENT and at a higher rate than placebo in CUPID Study A, B and C (pooled safety  
 population).  
-Table 13: Adverse Reactions That Occurred in ≥2% of Adult and Pediatric Subjects 12  
-Years of Age and Older with CSU Treated with DUPIXENT in CUPID  
-Study A, B, and C (Pooled Safety Population) and Greater than Placebo:  
+Table 13: Adverse Reactions That Occurred in ≥2% of Adult and Pediatric Subjects 12 Years of Age and Older with CSU Treated with DUPIXENT in CUPID Study A, B, and C (Pooled Safety Population) and Greater than Placebo:  
 Research presents safety data from the CUPID clinical trial program (Studies A, B, and C), which evaluated DUPIXENT in patients aged 12 years and older with chronic spontaneous urticaria (CSU). Chronic spontaneous urticaria is a skin condition characterized by recurrent episodes of hives (itchy, raised welts) and sometimes swelling (angioedema) that occur without an identifiable external trigger and persist for at least 6 weeks. The table shows adverse reactions that occurred in at least 2% of DUPIXENT-treated patients from the pooled safety population across all three studies and at a higher rate than in the placebo group.  
 The pooled analysis includes 195 patients who received DUPIXENT 200 mg every 2 weeks (Q2W) and 197 patients who received placebo. Notably, the table shows only one adverse reaction meeting the reporting threshold: injection site reactions, which occurred in 20 patients (10.3%) in the DUPIXENT group compared to 16 patients (8.1%) in the placebo group—a difference of only 2.2 percentage points. The footnote clarifies that "injection site reactions" is a cluster term that encompasses several related events including injection site dermatitis, injection site erythema (redness), injection site hematoma (bruising), injection site induration (hardening), injection site pain, injection site pruritus (itching), and injection site reaction (a general term).  
 The remarkably sparse safety table—showing only injection site reactions as the sole adverse event meeting the reporting criteria—is actually quite striking and suggests an excellent safety profile for DUPIXENT in CSU patients. The fact that no other adverse reactions occurred at rates of 2% or higher in the DUPIXENT group compared to placebo indicates that treatment was very well tolerated, with minimal systemic side effects. Even the injection site reactions, while slightly more Sonnet 4.5
 
-**Bullous Pemphigoid**  
+---
+
+**6.18 Clinical Trial Experiences for Patients with Bullous Pemphigoid**  
 The safety of DUPIXENT was evaluated in a 52-week, randomized, double-blind, parallelgroup, multicenter, placebo-controlled trial (ADEPT) in a total of 106 adult subjects with  
 moderate-to-severe bullous pemphigoid (BP) \[see Clinical Studies (14.8)\]. Of the 106  
 randomized subjects, all received at least one dose of DUPIXENT or placebo with a course of  
@@ -544,10 +546,11 @@ Table 14: Adverse Reactions Occurring in ≥2% of Adult Subjects with BP Treated
 with DUPIXENT in ADEPT and Greater than Placebo:  
 Research presents safety data from the ADEPT clinical trial, which evaluated DUPIXENT in adult patients with bullous pemphigoid (BP), a rare autoimmune blistering disease of the skin. Bullous pemphigoid primarily affects older adults and is characterized by large, fluid-filled blisters that develop on the skin, often accompanied by intense itching. The condition occurs when the immune system mistakenly attacks proteins that anchor the outer layer of skin to deeper layers, causing separation and blister formation. The standard treatment involves oral corticosteroids (OCS), but these carry significant side effects, especially with long-term use. The ADEPT trial investigated whether adding DUPIXENT to a tapering course of oral corticosteroids could improve outcomes while potentially reducing corticosteroid exposure.  
 Adverse reactions that occurred in at least 2% of DUPIXENT-treated patients and at a higher rate than in the placebo group. The trial enrolled 53 patients who received DUPIXENT 300 mg every 2 weeks plus oral corticosteroids, and 53 patients who received placebo plus oral corticosteroids. Only four adverse reactions met the reporting criteria. Arthralgia (joint pain) occurred in 5 patients (9%) in the DUPIXENT group compared to 3 patients (6%) in the placebo group—a modest 3 percentage point difference. Conjunctivitis (eye inflammation) was reported in 4 patients (8%) receiving DUPIXENT versus none (0%) in the placebo group. Vision blurred occurred in 4 patients (8%) on DUPIXENT and none on placebo. Herpes viral infections, which the footnote specifies include herpes simplex and herpes zoster (shingles), occurred in 3 patients (6%) on DUPIXENT versus none on placebo. Keratitis (corneal inflammation) was reported in 2 patients (4%) on DUPIXENT and none on placebo.  
-The safety profile shown in this table reveals a few notable patterns. First, the overall rate of adverse reactions is quite low, with even the most common events (arthralgia and conjunctivitis/vision blurred) occurring in less than 10% of patients. Second, there appears to be a signal for eye-related adverse events (conjunctivitis, vision blurred, and keratitis), which is consistent with observations from DUPIXENT trials in other indications, particularly atopic dermatitis. These ocular events are generally mild to moderate and manageable, but they represent a known class effect that clinicians monitor when prescribing DUPIXENT. Third, the emergence of herpes viral infections in 6% of DUPIXENT-treated patients compared to none in placebo is noteworthy, though the absolute numbers are small (3 patients). This could reflect some degree of immune modulation, though it's important to note that both groups were also receiving oral corticosteroids, which themselves can suppress immune function. The footnote clarifying that patients were receiving a tapering course of oral corticosteroids is important context—the goal of adding DUPIXENT was to control the bullous pemphigoid while reducing the need for prolonged high-dose corticosteroid therapy, which carries its own substantial risks including infections, bone loss, metabolic effects, and other complications. Overall, the safety profile appears quite favorable for this patient population, particularly given that these are older adults with a serious autoimmune blistering disease who would otherwise require extended high-dose corticosteroid treatment with its associated toxicities.
-
+The safety profile shown in this table reveals a few notable patterns. First, the overall rate of adverse reactions is quite low, with even the most common events (arthralgia and conjunctivitis/vision blurred) occurring in less than 10% of patients. Second, there appears to be a signal for eye-related adverse events (conjunctivitis, vision blurred, and keratitis), which is consistent with observations from DUPIXENT trials in other indications, particularly atopic dermatitis. These ocular events are generally mild to moderate and manageable, but they represent a known class effect that clinicians monitor when prescribing DUPIXENT. Third, the emergence of herpes viral infections in 6% of DUPIXENT-treated patients compared to none in placebo is noteworthy, though the absolute numbers are small (3 patients). This could reflect some degree of immune modulation, though it's important to note that both groups were also receiving oral corticosteroids, which themselves can suppress immune function. The footnote clarifying that patients were receiving a tapering course of oral corticosteroids is important context—the goal of adding DUPIXENT was to control the bullous pemphigoid while reducing the need for prolonged high-dose corticosteroid therapy, which carries its own substantial risks including infections, bone loss, metabolic effects, and other complications. Overall, the safety profile appears quite favorable for this patient population, particularly given that these are older adults with a serious autoimmune blistering disease who would otherwise require extended high-dose corticosteroid treatment with its associated toxicities.  
 A case of AGEP was reported in 1 subject with BP treated with DUPIXENT compared with 0  
 subjects in the placebo group.
+
+---
 
 **Specific Adverse Reactions for AD, Asthma, CRSwNP, EoE, PN, COPD, CSU and BP**  
 **Conjunctivitis and Keratitis**  
@@ -589,7 +592,9 @@ development program.
 Among subjects with BP, the frequency of conjunctivitis and keratitis was 8% and 4% in the  
 DUPIXENT group and 0% and 0% in the placebo group, respectively.
 
-**Eczema Herpeticum and Herpes Zoster**  
+---
+
+**6.19 Clinical Trial Experiences for Patients with Eczema Herpeticum and Herpes Zoster**  
 The rate of eczema herpeticum was similar in the placebo and DUPIXENT groups in the AD  
 trials. The rates remained stable through 260 weeks in the long-term OLE trial (AD-1225).  
 Herpes zoster was reported in \<1% of the DUPIXENT groups (1 per 100 patient-years) and in  
@@ -609,6 +614,9 @@ herpeticum reported in the CSU development program.
 Among subjects with BP, herpes zoster was reported in 4% of the DUPIXENT group and 0% of  
 the placebo group.
 
+---
+
+**Clinical Trial Experiences in DUPIXENT-treated subjects** **\- General Data**  
 **Hypersensitivity Reactions**  
 Hypersensitivity reactions were reported in \<1% of DUPIXENT-treated subjects. These included  
 anaphylaxis, AGEP, serum sickness or serum sickness-like reactions, generalized urticaria, rash, erythema nodosum, and erythema multiforme \[see Contraindications (4), and Clinical  
@@ -666,8 +674,7 @@ with asthma (QUEST), cardiovascular thromboembolic events (cardiovascular deaths
 myocardial infarctions, and non-fatal strokes) were reported in 1 (0.2%) of the DUPIXENT 200  
 mg Q2W group, 4 (0.6%) of the DUPIXENT 300 mg Q2W group, and 2 (0.3%) of the placebo  
 group.  
-In the 1-year placebo-controlled trial in subjects with AD (CHRONOS), cardiovascular  
-thromboembolic events (cardiovascular deaths, non-fatal myocardial infarctions, and non-fatal  
+In the 1-year placebo-controlled trial in subjects with AD (CHRONOS), cardiovascular thromboembolic events (cardiovascular deaths, non-fatal myocardial infarctions, and non-fatal  
 strokes) were reported in 1 (0.9%) of the DUPIXENT \+ TCS 300 mg Q2W group, 0 (0.0%) of  
 the DUPIXENT \+ TCS 300 mg QW group, and 1 (0.3%) of the placebo \+ TCS group.  
 In the 24-week placebo-controlled trial in adult subjects with CRSwNP (SINUS-24),  
@@ -696,13 +703,12 @@ scaling, edema, papules, pruritus, burning, and pain; new-onset psoriasis, vascu
 
 **8 USE IN SPECIFIC POPULATIONS**  
 **8.1 Pregnancy**  
-Pregnancy Exposure Registry  
+**Pregnancy Exposure Registry**  
 There is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to DUPIXENT during pregnancy.  
 Healthcare providers and patients may call 1-877-311-8972 or go to  
 https://mothertobaby.org/ongoing-study/dupixent/ to enroll in or to obtain information about the  
-registry.
-
-Risk Summary  
+registry.  
+**Risk Summary**  
 Available data from case reports and case series with DUPIXENT use in pregnant women have  
 not identified a drug-associated risk of major birth defects, miscarriage, or adverse maternal or  
 fetal outcomes. Human IgG antibodies are known to cross the placental barrier; therefore,  
@@ -719,24 +725,26 @@ unknown. All pregnancies have a background risk of birth defect, loss or other a
 outcomes. In the U.S. general population, the estimated background risk of major birth defects  
 and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
-Clinical Considerations  
+**Clinical Considerations**  
 Disease-Associated Maternal and/or Embryo-fetal Risk  
 In women with poorly or moderately controlled asthma, evidence demonstrates that there is an  
 increased risk of preeclampsia in the mother and prematurity, low birth weight, and small for  
 gestational age in the neonate. The level of asthma control should be closely monitored in  
 pregnant women and treatment adjusted as necessary to maintain optimal control.
 
-Fetal/Neonatal Adverse Reactions  
+**Fetal/Neonatal Adverse Reactions**  
 Transport of endogenous IgG antibodies across the placenta increases as pregnancy progresses, and peaks during the third trimester. Therefore, DUPIXENT may be present in infants exposed in utero. The potential clinical impact of dupilumab exposure in infants exposed in utero should be considered.
 
-Data  
-Animal Data  
+**Data**  
+**Animal Data**  
 In an enhanced pre- and post-natal development toxicity study, pregnant cynomolgus monkeys  
 were administered weekly subcutaneous doses of homologous antibody against IL-4Rα up to 10  
 times the MRHD (on a mg/kg basis of 100 mg/kg/week) from the beginning of organogenesis to  
 parturition. No treatment-related adverse effects on embryo-fetal toxicity or malformations, or on  
 morphological, functional, or immunological development were observed in the infants from  
 birth through 6 months of age.
+
+---
 
 **8.2 Lactation**  
 Risk Summary  
@@ -746,8 +754,10 @@ The effects of local gastrointestinal exposure and limited systemic exposure to 
 breastfed infant are unknown. The developmental and health benefits of breastfeeding should be considered along with the mother’s clinical need for DUPIXENT and any potential adverse  
 effects on the breastfed child from DUPIXENT or from the underlying maternal condition.
 
+---
+
 **8.4 Pediatric Use**  
-**Atopic Dermatitis**  
+**Pediatric Use in Atopic Dermatitis**   
 The safety and effectiveness of DUPIXENT have been established in pediatric patients 6 months of age and older with moderate-to-severe AD, whose disease is not adequately controlled with topical prescription therapies or when those therapies are not advisable.
 
 Use of DUPIXENT in this age group is supported by data from the following clinical trials:  
@@ -774,42 +784,15 @@ Adverse Reactions (6.1) and Clinical Studies (14.1)\].
 Safety and effectiveness of DUPIXENT have not been established in pediatric patients younger  
 than 6 months of age with AD.
 
-**Asthma**  
-The safety and effectiveness of DUPIXENT for an add-on maintenance treatment in patients  
-with moderate-to-severe asthma characterized by an eosinophilic phenotype or with oral  
-corticosteroid dependent asthma have been established in pediatric patients 6 years of age and  
-older. Use of DUPIXENT for this indication is supported by evidence from adequate and wellcontrolled studies in adult and pediatric patients 6 years and older \[see Clinical Studies (14.2)\].  
-Pediatric Subjects 12 to 17 Years of Age:  
-A total of 107 pediatric subjects 12 to 17 years of age with moderate-to-severe asthma were  
-enrolled in QUEST and received either 200 mg (N=21) or 300 mg (N=18) DUPIXENT (or  
-matching placebo either 200 mg \[N=34\] or 300 mg \[N=34\]) Q2W. Asthma exacerbations and  
-lung function were assessed in both pediatric subjects 12 to 17 years of age and adults. For both the 200 mg and 300 mg Q2W doses, improvements in FEV1 (LS mean change from baseline at Week 12\) were observed (0.36 L and 0.27 L, respectively). For the 200 mg Q2W dose, subjects had a reduction in the rate of severe exacerbations that was consistent with adults. Dupilumab exposure was higher in pediatric subjects 12 to 17 years of age than that in adults at the respective dose level which was mainly accounted for by difference in body weight \[see Clinical Pharmacology (12.3)\].  
+**Pediatric Use in Asthma:** The safety and effectiveness of DUPIXENT for an add-on maintenance treatment in patients with moderate-to-severe asthma characterized by an eosinophilic phenotype or with oral corticosteroid dependent asthma have been established in pediatric patients 6 years of age and older. Use of DUPIXENT for this indication is supported by evidence from adequate and wellcontrolled studies in adult and pediatric patients 6 years and older \[see Clinical Studies (14.2)\].  
+**Pediatric Subjects 12 to 17 Years of Age:** A total of 107 pediatric subjects 12 to 17 years of age with moderate-to-severe asthma were enrolled in QUEST and received either 200 mg (N=21) or 300 mg (N=18) DUPIXENT (or matching placebo either 200 mg \[N=34\] or 300 mg \[N=34\]) Q2W. Asthma exacerbations and lung function were assessed in both pediatric subjects 12 to 17 years of age and adults. For both the 200 mg and 300 mg Q2W doses, improvements in FEV1 (LS mean change from baseline at Week 12\) were observed (0.36 L and 0.27 L, respectively). For the 200 mg Q2W dose, subjects had a reduction in the rate of severe exacerbations that was consistent with adults. Dupilumab exposure was higher in pediatric subjects 12 to 17 years of age than that in adults at the respective dose level which was mainly accounted for by difference in body weight \[see Clinical Pharmacology (12.3)\].  
 The adverse event profile in pediatric subjects 12 to 17 years of age was generally similar to the  
 adults \[see Adverse Reactions (6.1)\].
 
-Pediatric Subjects 6 to 11 Years of Age:  
-A total of 408 pediatric subjects 6 to 11 years of age with moderate-to-severe asthma were  
-enrolled in VOYAGE, which evaluated doses of 100 mg Q2W or 200 mg Q2W. Improvement in  
-asthma exacerbations and lung function were demonstrated \[see Clinical Studies (14.2)\]. The  
-effectiveness of DUPIXENT 300 mg Q4W in subjects 6 to 11 years of age with body weight 15  
-to \<30 kg was extrapolated from efficacy of 100 mg Q2W in VOYAGE with support from  
-population pharmacokinetic analyses showing higher drug exposure levels with 300 mg Q4W  
-\[see Clinical Pharmacology (12.3)\]. Subjects who completed the treatment period of the  
-VOYAGE study could participate in the open-label extension study (LTS14424). Eighteen  
-subjects (≥15 to \<30 kg) out of 365 subjects were exposed to 300 mg Q4W in this study, and the  
-safety profile in these eighteen subjects was consistent with that seen in VOYAGE. Additional  
-safety for DUPIXENT 300 mg Q4W is based upon available safety information from the  
-pediatric AD indication \[see Adverse Reactions (6.1) and Clinical Pharmacology (12.3)\].  
-Safety and effectiveness of DUPIXENT have not been established in pediatric patients younger  
-than 6 years of age with asthma.
+**Pediatric Subjects 6 to 11 Years of Age:** A total of 408 pediatric subjects 6 to 11 years of age with moderate-to-severe asthma were enrolled in VOYAGE, which evaluated doses of 100 mg Q2W or 200 mg Q2W. Improvement in asthma exacerbations and lung function were demonstrated \[see Clinical Studies (14.2)\]. The effectiveness of DUPIXENT 300 mg Q4W in subjects 6 to 11 years of age with body weight 15 to \<30 kg was extrapolated from efficacy of 100 mg Q2W in VOYAGE with support from population pharmacokinetic analyses showing higher drug exposure levels with 300 mg Q4W \[see Clinical Pharmacology (12.3)\]. Subjects who completed the treatment period of the VOYAGE study could participate in the open-label extension study (LTS14424). Eighteen subjects (≥15 to \<30 kg) out of 365 subjects were exposed to 300 mg Q4W in this study, and the safety profile in these eighteen subjects was consistent with that seen in VOYAGE. Additional safety for DUPIXENT 300 mg Q4W is based upon available safety information from the pediatric AD indication \[see Adverse Reactions (6.1) and Clinical Pharmacology (12.3)\]. Safety and effectiveness of DUPIXENT have not been established in pediatric patients younger than 6 years of age with asthma.
 
-**CRSwNP**  
-The safety and effectiveness of DUPIXENT for add-on maintenance treatment in patients with  
-inadequately controlled chronic rhinosinusitis with nasal polyps (CRSwNP) have been  
-established in pediatric patients aged 12 years and older. Use of DUPIXENT for this indication is  
-supported by evidence from adequate and well-controlled studies of DUPIXENT as add-on  
-maintenance treatment in adults with inadequately controlled CRSwNP (SINUS-24 and  
-SINUS-52) with the following additional data:  
+**Pediatric Use for CRSwNP**  
+The safety and effectiveness of DUPIXENT for add-on maintenance treatment in patients with inadequately controlled chronic rhinosinusitis with nasal polyps (CRSwNP) have been established in pediatric patients aged 12 years and older. Use of DUPIXENT for this indication is supported by evidence from adequate and well-controlled studies of DUPIXENT as add-on maintenance treatment in adults with inadequately controlled CRSwNP (SINUS-24 and SINUS-52) with the following additional data:  
 • Pharmacokinetic (PK) data from adult and pediatric patients aged 12 years and older with  
 moderate-to-severe asthma and adult patients with inadequately controlled CRSwNP  
 • Safety data in pediatric patients aged 12 years and older with moderate-to-severe asthma  
@@ -817,57 +800,34 @@ moderate-to-severe asthma and adult patients with inadequately controlled CRSwNP
 Safety and effectiveness of DUPIXENT have not been established in pediatric patients younger  
 than 12 years of age with CRSwNP.
 
-**EoE**  
-The safety and effectiveness of DUPIXENT for the treatment of EoE have been established in  
-pediatric subjects 1 year of age and older, weighing at least 15 kg. Use of DUPIXENT in this  
-population is supported by an adequate well-controlled study in adults and 72 pediatric subjects  
-12 to 17 years of age (Study EoE-1), a clinical study in 61 pediatric subjects 1 to 11 years of age  
-(Study EoE-2), and pharmacokinetic data in adult and pediatric subjects 1 to 17 years of age. The safety of DUPIXENT in pediatric subjects 1 to 17 years of age was similar to adults \[see Adverse Reactions (6.1), Clinical Pharmacology (12.3), and Clinical Studies (14.4)\].  
+**Pediatric Use for EoE**  
+The safety and effectiveness of DUPIXENT for the treatment of EoE have been established in pediatric subjects 1 year of age and older, weighing at least 15 kg. Use of DUPIXENT in this population is supported by an adequate well-controlled study in adults and 72 pediatric subjects 12 to 17 years of age (Study EoE-1), a clinical study in 61 pediatric subjects 1 to 11 years of age (Study EoE-2), and pharmacokinetic data in adult and pediatric subjects 1 to 17 years of age. The safety of DUPIXENT in pediatric subjects 1 to 17 years of age was similar to adults \[see Adverse Reactions (6.1), Clinical Pharmacology (12.3), and Clinical Studies (14.4)\].  
 Safety and effectiveness of DUPIXENT have not been established in pediatric patients younger  
 than 1 year of age, or weighing less than 15 kg, with EoE.
 
-**Prurigo Nodularis**  
-Safety and effectiveness of DUPIXENT have not been established in pediatric patients with PN.  
-Chronic Obstructive Pulmonary Disease  
-The safety and effectiveness of DUPIXENT have not been established in pediatric patients with  
-COPD. COPD is largely a disease of adult patients.
+**Pediatric Use for Prurigo Nodularis**  
+Safety and effectiveness of DUPIXENT have not been established in pediatric patients with PN.
 
-**Chronic Spontaneous Urticaria**  
-The safety and effectiveness of DUPIXENT for the treatment of CSU in patients who remain  
-symptomatic despite H1 antihistamine treatment have been established in pediatric patients 12  
-years of age and older. The use of DUPIXENT in this indication is supported by evidence from  
-two adequate and well-controlled studies in adults with additional pharmacokinetic data in 6  
-pediatric patients 12 years of age and older, and safety data in pediatric patients in other  
-indications \[see Dosage and Administration (2.9), Clinical Pharmacology (12.3), and Clinical  
-Studies (14.7)\].  
-Safety and effectiveness of DUPIXENT have not been established in pediatric patients younger  
-than 12 years of age, and/or weighing less than 30 kg, with CSU.  
-Bullous Pemphigoid  
-The safety and effectiveness of DUPIXENT have not been established in pediatric patients with  
-BP. BP is largely a disease of adult patients.
+**Pediatric Use for Chronic Obstructive Pulmonary Disease**  
+The safety and effectiveness of DUPIXENT have not been established in pediatric patients with COPD. COPD is largely a disease of adult patients.
 
-**8.5 Geriatric Use**  
-Of the 1539 subjects with AD exposed to DUPIXENT in a dose-ranging study and placebocontrolled trials, 70 subjects were 65 years or older. Clinical trials of DUPIXENT in AD did not include sufficient numbers of subjects aged 65 years and older to determine whether they respond differently from younger subjects.  
-Of the 1977 subjects with asthma exposed to DUPIXENT, a total of 240 subjects were 65 years  
-or older. Efficacy and safety in this age group was similar to the overall study population.  
-Of the 440 subjects with CRSwNP exposed to DUPIXENT, a total of 79 subjects were 65 years  
-or older. Efficacy and safety in this age group were similar to the overall study population.  
-Clinical studies of DUPIXENT in EoE did not include sufficient numbers of subjects aged 65  
-years and older to determine whether they respond differently from younger adult subjects.  
-Of the 152 subjects with PN exposed to DUPIXENT, a total of 37 were 65 years or older  
-including 8 subjects 75 years or older. Clinical trials did not include a sufficient number of  
-subjects 65 years of age and older to determine whether they respond differently from younger  
-adult subjects.  
-Of the 1874 subjects with COPD randomized in clinical trials of DUPIXENT, a total of 1072  
-were 65 years or older, while 244 subjects were 75 years or older. No overall differences in  
-safety or effectiveness of DUPIXENT have been observed between subjects 65 years of age and older and younger adult subjects.  
-Of the 198 subjects with CSU exposed to DUPIXENT, a total of 30 subjects were 65 years or  
-older, including 7 subjects 75 years or older. Efficacy and safety in subjects 65 years or older  
-were similar to the overall study population.  
-Of the 53 subjects with BP exposed to DUPIXENT, a total of 40 were 65 years or older,  
-including 22 subjects 75 years or older. Ten percent of subjects aged 65 years and older treated  
-with DUPIXENT had an adverse reaction of vision blurred compared to zero in younger adult  
-subjects.
+**Pediatric Use for Chronic Spontaneous Urticaria**  
+The safety and effectiveness of DUPIXENT for the treatment of CSU in patients who remain symptomatic despite H1 antihistamine treatment have been established in pediatric patients 12 years of age and older. The use of DUPIXENT in this indication is supported by evidence from two adequate and well-controlled studies in adults with additional pharmacokinetic data in 6 pediatric patients 12 years of age and older, and safety data in pediatric patients in other indications \[see Dosage and Administration (2.9), Clinical Pharmacology (12.3), and Clinical Studies (14.7)\]. Safety and effectiveness of DUPIXENT have not been established in pediatric patients younger than 12 years of age, and/or weighing less than 30 kg, with CSU.
+
+**Pediatric Use for Bullous Pemphigoid:** The safety and effectiveness of DUPIXENT have not been established in pediatric patients with BP. BP is largely a disease of adult patients.
+
+---
+
+**8.5 Geriatric Use**
+
+* Of the 1539 subjects with AD exposed to DUPIXENT in a dose-ranging study and placebocontrolled trials, 70 subjects were 65 years or older. Clinical trials of DUPIXENT in AD did not include sufficient numbers of subjects aged 65 years and older to determine whether they respond differently from younger subjects.  
+* Of the 1977 subjects with asthma exposed to DUPIXENT, a total of 240 subjects were 65 years or older. Efficacy and safety in this age group was similar to the overall study population.  
+* Of the 440 subjects with CRSwNP exposed to DUPIXENT, a total of 79 subjects were 65 years or older. Efficacy and safety in this age group were similar to the overall study population.  
+* Clinical studies of DUPIXENT in EoE did not include sufficient numbers of subjects aged 65 years and older to determine whether they respond differently from younger adult subjects.  
+* Of the 152 subjects with PN exposed to DUPIXENT, a total of 37 were 65 years or older including 8 subjects 75 years or older. Clinical trials did not include a sufficient number of subjects 65 years of age and older to determine whether they respond differently from younger adult subjects.  
+* Of the 1874 subjects with COPD randomized in clinical trials of DUPIXENT, a total of 1072 were 65 years or older, while 244 subjects were 75 years or older. No overall differences in safety or effectiveness of DUPIXENT have been observed between subjects 65 years of age and older and younger adult subjects.  
+* Of the 198 subjects with CSU exposed to DUPIXENT, a total of 30 subjects were 65 years or older, including 7 subjects 75 years or older. Efficacy and safety in subjects 65 years or older were similar to the overall study population.  
+* Of the 53 subjects with BP exposed to DUPIXENT, a total of 40 were 65 years or older, including 22 subjects 75 years or older. Ten percent of subjects aged 65 years and older treated with DUPIXENT had an adverse reaction of vision blurred compared to zero in younger adult subjects.
 
 **10 OVERDOSAGE**  
 There is no specific treatment for DUPIXENT overdose. In the event of overdosage, contact  
@@ -976,46 +936,30 @@ No overall differences in the pharmacokinetics of dupilumab were observed betwee
 younger adult subjects.
 
 **Pediatric Patients**  
-**Atopic Dermatitis**  
-For pediatric subjects 12 years of age and older with AD receiving every 2 week dosing (Q2W)  
-with either 200 mg (\<60 kg) or 300 mg (≥60 kg), the mean ± SD steady-state trough  
-concentration of dupilumab was 54.5±27.0 mcg/mL.  
-For pediatric subjects 6 to 11 years of age with AD receiving every 2 week dosing (Q2W) with  
-200 mg (≥30 kg) or every 4 week dosing (Q4W) with 300 mg (\<30 kg), mean ± SD steady-state  
-trough concentration was 86.0±34.6 mcg/mL and 98.7±33.2 mcg/mL, respectively.  
-For pediatric subjects 6 months to 5 years of age with AD receiving every 4 week dosing (Q4W)  
-with 300 mg (≥15 to \<30 kg) or 200 mg (≥5 to \<15 kg), the mean ± SD steady-state trough  
-concentration was 110±42.8 mcg/mL and 109±50.8 mcg/mL, respectively.
+**Atopic Dermatitis**
 
-**Asthma**  
-A total of 107 pediatric subjects 12 to 17 years of age with asthma were enrolled in QUEST. The  
-mean ± SD steady-state trough concentrations of dupilumab were 107±51.6 mcg/mL and  
-46.7±26.9 mcg/mL, respectively, for 300 mg or 200 mg administered Q2W.  
-In VOYAGE, dupilumab pharmacokinetics was investigated in 270 subjects with moderate-tosevere asthma following subcutaneous administration of either 100 mg Q2W (for 91 pediatric  
-subjects weighing \<30 kg) or 200 mg Q2W (for 179 pediatric subjects weighing ≥30 kg). The  
-mean ± SD steady-state trough concentration was 58.4±28.0 mcg/mL and 85.1±44.9 mcg/mL,  
-respectively. Simulation of a 300 mg Q4W subcutaneous dose in pediatric subjects 6 to 11 years  
-of age with body weight of ≥15 to \<30 kg resulted in predicted steady-state trough  
-concentrations (98.7±41.0 mcg/mL) and average concentrations higher than the observed trough concentrations and average concentrations of 100 mg Q2W (\<30 kg).  
-CRSwNP Clinical studies have not been conducted in pediatric patients aged 12 years and older with CRSwNP. Dupilumab exposures are expected to be comparable between adults and pediatric patients aged 12 years and older at the recommended dosage for CRSwNP (300 mg every 2 weeks).
+* For pediatric subjects 12 years of age and older with AD receiving every 2 week dosing (Q2W) with either 200 mg (\<60 kg) or 300 mg (≥60 kg), the mean ± SD steady-state trough concentration of dupilumab was 54.5±27.0 mcg/mL.  
+* For pediatric subjects 6 to 11 years of age with AD receiving every 2 week dosing (Q2W) with 200 mg (≥30 kg) or every 4 week dosing (Q4W) with 300 mg (\<30 kg), mean ± SD steady-state trough concentration was 86.0±34.6 mcg/mL and 98.7±33.2 mcg/mL, respectively.  
+* For pediatric subjects 6 months to 5 years of age with AD receiving every 4 week dosing (Q4W) with 300 mg (≥15 to \<30 kg) or 200 mg (≥5 to \<15 kg), the mean ± SD steady-state trough concentration was 110±42.8 mcg/mL and 109±50.8 mcg/mL, respectively.
 
-**Eosinophilic Esophagitis**  
-In Study EoE-1, dupilumab pharmacokinetics were investigated in 35 pediatric subjects 12 to 17  
-years of age, weighing at least 40 kg, with EoE, receiving 300 mg QW. The mean ± SD steadystate trough concentration of dupilumab was 227±95.3 mcg/mL.  
-In Study EoE-2 Part A, dupilumab pharmacokinetics were investigated in 20 pediatric subjects 1  
-to 11 years of age with EoE receiving the following weight-based dosing regimens: ≥15 to \<30  
-kg (200 mg Q2W) and ≥30 to \<40 kg (300 mg Q2W). At Week 16, the mean ± SD steady-state  
-trough concentration of dupilumab was 174±66.2 mcg/mL.  
-The systemic exposure in pediatric subjects 1 to 11 years of age with a body weight ≥40 kg  
-receiving 300 mg QW is expected to be comparable to adult and pediatric subjects 12 years and  
-older with a body weight ≥40 kg. The systemic exposure in pediatric subjects 12 to 17 years of  
-age with a body weight \<40 kg receiving 300 mg Q2W is expected to be comparable to pediatric  
-subjects 6 to 11 years of age.
+**Asthma**
+
+* A total of 107 pediatric subjects 12 to 17 years of age with asthma were enrolled in QUEST. The mean ± SD steady-state trough concentrations of dupilumab were 107±51.6 mcg/mL and 46.7±26.9 mcg/mL, respectively, for 300 mg or 200 mg administered Q2W.  
+* In VOYAGE, dupilumab pharmacokinetics was investigated in 270 subjects with moderate-tosevere asthma following subcutaneous administration of either 100 mg Q2W (for 91 pediatric subjects weighing \<30 kg) or 200 mg Q2W (for 179 pediatric subjects weighing ≥30 kg). The mean ± SD steady-state trough concentration was 58.4±28.0 mcg/mL and 85.1±44.9 mcg/mL, respectively. Simulation of a 300 mg Q4W subcutaneous dose in pediatric subjects 6 to 11 years of age with body weight of ≥15 to \<30 kg resulted in predicted steady-state trough concentrations (98.7±41.0 mcg/mL) and average concentrations higher than the observed trough concentrations and average concentrations of 100 mg Q2W (\<30 kg).  
+* CRSwNP Clinical studies have not been conducted in pediatric patients aged 12 years and older with CRSwNP. Dupilumab exposures are expected to be comparable between adults and pediatric patients aged 12 years and older at the recommended dosage for CRSwNP (300 mg every 2 weeks).
+
+**Eosinophilic Esophagitis**
+
+* In Study EoE-1, dupilumab pharmacokinetics were investigated in 35 pediatric subjects 12 to 17 years of age, weighing at least 40 kg, with EoE, receiving 300 mg QW. The mean ± SD steadystate trough concentration of dupilumab was 227±95.3 mcg/mL.  
+* In Study EoE-2 Part A, dupilumab pharmacokinetics were investigated in 20 pediatric subjects 1 to 11 years of age with EoE receiving the following weight-based dosing regimens: ≥15 to \<30 kg (200 mg Q2W) and ≥30 to \<40 kg (300 mg Q2W). At Week 16, the mean ± SD steady-state trough concentration of dupilumab was 174±66.2 mcg/mL.  
+* The systemic exposure in pediatric subjects 1 to 11 years of age with a body weight ≥40 kg receiving 300 mg QW is expected to be comparable to adult and pediatric subjects 12 years and older with a body weight ≥40 kg. The systemic exposure in pediatric subjects 12 to 17 years of age with a body weight \<40 kg receiving 300 mg Q2W is expected to be comparable to pediatric subjects 6 to 11 years of age.
 
 **Chronic Spontaneous Urticaria**  
 A total of 12 pediatric subjects 12 to 17 years of age with CSU were enrolled in CUPID. The  
 observed steady-state trough concentrations of 6 pediatric subjects 12 to 17 years of age with  
 CSU who received DUPIXENT 300 mg Q2W or 200 mg Q2W were within the range of steadystate trough concentrations in adult subjects with CSU who received DUPIXENT 300 mg Q2W.
+
+---
 
 **Drug Interaction Studies**  
 An effect of dupilumab on the PK of co-administered medications is not expected. Based on the  
@@ -1028,6 +972,8 @@ warfarin (metabolized by CYP2C9), omeprazole (metabolized by CYP2C19), metoprolo
 with 12-13 evaluable subjects with AD (a SC loading dose of 600 mg followed by 300 mg SC  
 weekly for six weeks). No clinically significant changes in AUC were observed. The largest  
 effect was observed for metoprolol (CYP2D6) with an increase in AUC of 29%.
+
+---
 
 **12.6 Immunogenicity**  
 The observed incidence of anti-drug antibodies is highly dependent on the sensitivity and  
@@ -1043,25 +989,22 @@ Starting with Atopic Dermatitis, multiple populations were studied. In adults re
 For Asthma, adults and adolescents aged 12 years and older receiving 300 mg Q2W for 52 weeks showed among 3,226 patients: 5% treatment-emergent ADAs, 13% persistent ADAs, and 18-12% neutralizing antibodies (the notation suggests approximately 12-18% range). The asthma population appears to have higher rates of persistent and neutralizing antibodies compared to the atopic dermatitis population. In the 6 to 11 years age group receiving 100 or 200 mg Q2W for 52 weeks, 368 patients were evaluated: 29% developed treatment-emergent ADAs, 26% had persistent ADAs, and 21-24% had neutralizing antibodies—substantially higher rates than in older asthma patients or in pediatric atopic dermatitis patients.  
 Moving to other indications: For Chronic Rhinosinusitis with Nasal Polyps (CRSwNP), adults receiving 300 mg Q2W for 52 weeks among 818 patients showed 8% treatment-emergent ADAs, 17% persistent ADAs, and 5% neutralizing antibodies. In Eosinophilic Esophagitis, adults and adolescents 12 years and older receiving 300 mg QW for 52 weeks had among 140 patients: 1% treatment-emergent ADAs, less than 1% persistent ADAs, and none developed neutralizing antibodies—notably low rates. In Prurigo Nodularis, adults receiving 300 mg Q2W for 24 weeks showed among 313 patients: 11% treatment-emergent ADAs, 27% persistent ADAs, and 4-11% neutralizing antibodies. For Chronic Obstructive Pulmonary Disease (COPD), adults receiving 300 mg Q2W for 52 weeks among 792 patients had: 2% treatment-emergent ADAs, 24% persistent ADAs, and 28-77% neutralizing antibodies—the highest neutralizing antibody rate observed across all indications, which is a notable finding. For Chronic Spontaneous Urticaria, adults and adolescents receiving 200 or 300 mg Q2W through 24 weeks showed among 193 patients: 9% treatment-emergent ADAs, 1% persistent ADAs, and 2-9% neutralizing antibodies. Finally, for Bullous Pemphigoid, adults receiving 300 mg Q2W for 52 weeks among 53 patients demonstrated: 2% treatment-emergent ADAs, less than 1% persistent ADAs, and 2-2% neutralizing antibodies.  
 Treatment-emergent ADAs are defined as occurring after at least one dose of study medication, with positive responses confirmed by cluster analysis. Persistent ADAs are defined as positive responses in two or more consecutive post-dose samples. The NAR (neutralizing antibody rate) incidence is reported as a percentage of subjects with treatment-emergent ADAs, which explains why some percentages appear unusual—they represent the proportion of ADA-positive patients who also had neutralizing antibodies, not the overall study population. Importantly, one footnote addresses a key clinical question: immunogenicity was not reported to have clinically meaningful effects on the pharmacokinetic (drug levels), efficacy, or safety profile of DUPIXENT based on pooled data. This is reassuring and suggests that even when ADAs develop, they typically don't significantly impact how well the drug works or its safety profile.  
-Several important patterns emerge from this comprehensive dataset. First, ADA rates vary considerably across indications and age groups, with pediatric asthma patients (6-11 years) showing the highest rates of treatment-emergent and neutralizing antibodies (around 26-29%). Second, the COPD population showed unusually high neutralizing antibody rates, which warrants monitoring but appears not to have affected clinical outcomes based on the efficacy data. Third, despite these variations in immunogenicity, the consistent message is that ADA development has not been associated with clinically meaningful impacts on DUPIXENT's efficacy or safety across the diverse patient populations studied. This extensive immunogenicity monitoring demonstrates thorough safety surveillance and provides reassurance that DUPIXENT's therapeutic benefits are maintained even in patients who develop immune responses to the drug itself.
-
+Several important patterns emerge from this comprehensive dataset. First, ADA rates vary considerably across indications and age groups, with pediatric asthma patients (6-11 years) showing the highest rates of treatment-emergent and neutralizing antibodies (around 26-29%). Second, the COPD population showed unusually high neutralizing antibody rates, which warrants monitoring but appears not to have affected clinical outcomes based on the efficacy data. Third, despite these variations in immunogenicity, the consistent message is that ADA development has not been associated with clinically meaningful impacts on DUPIXENT's efficacy or safety across the diverse patient populations studied. This extensive immunogenicity monitoring demonstrates thorough safety surveillance and provides reassurance that DUPIXENT's therapeutic benefits are maintained even in patients who develop immune responses to the drug itself.  
 Two adult subjects with AD who experienced high titer antibody responses developed serum  
 sickness or serum sickness-like reactions during DUPIXENT therapy \[see Warnings and  
 Precautions (5.1)\].  
 The antibody titers detected in subjects who received DUPIXENT were mostly low. In subjects  
 who received DUPIXENT, development of high titer antibodies to DUPIXENT was associated  
-with lower serum dupilumab concentrations \[see Clinical Pharmacology (12.3)\].  
+with lower serum dupilumab concentrations \[see Clinical Pharmacology (12.3)\].
+
 **13 NONCLINICAL TOXICOLOGY**  
 13.1 Carcinogenesis, Mutagenesis, Impairment of Fertility  
 Animal studies have not been conducted to evaluate the carcinogenic or mutagenic potential of  
-dupilumab.  
-No effects on fertility parameters such as reproductive organs, menstrual cycle length, or sperm  
-analysis were observed in sexually mature mice that were subcutaneously administered a  
-homologous antibody against IL-4Rα at doses up to 200 mg/kg/week.
+Dupilumab. No effects on fertility parameters such as reproductive organs, menstrual cycle length, or sperm analysis were observed in sexually mature mice that were subcutaneously administered a homologous antibody against IL-4Rα at doses up to 200 mg/kg/week.
 
 **14 CLINICAL STUDIES**  
-**14.1 Atopic Dermatitis**  
-Adults with Atopic Dermatitis  
+**14.1 Clinical studies in Atopic Dermatitis**  
+**Clinical studies in Adults with Atopic Dermatitis**  
 Three randomized, double-blind, placebo-controlled trials (SOLO 1 (NCT02277743), SOLO 2  
 (NCT02277769), and CHRONOS (NCT02260986)) enrolled a total of 2119 adult subjects with  
 moderate-to-severe AD not adequately controlled by topical medication(s). Disease severity was defined by an Investigator’s Global Assessment (IGA) score ≥3 in the overall assessment of AD lesions on a severity scale of 0 to 4, an Eczema Area and Severity Index (EASI) score ≥16 on a scale of 0 to 72, and a minimum body surface area involvement of ≥10%. At baseline, the mean age of subjects was 38 years; 59% of subjects were male, 67% were White, 24% were Asian, and 6% were Black; 52% of subjects had a baseline IGA score of 3 (moderate AD), and 48% of subjects had a baseline IGA of 4 (severe AD). The baseline mean EASI score was 33 and the baseline weekly averaged Peak Pruritus Numeric Rating Scale (NRS) was 7 on a scale of 0-10.  
@@ -1107,12 +1050,9 @@ Peak Pruritus NRS
 a Full Analysis Set (FAS) includes all subjects randomized.  
 b Responder was defined as a subject with an IGA 0 or 1 (“clear” or “almost clear”) and a reduction of ≥2 points on  
 a 0-4 IGA scale. c Subjects who received rescue treatment or with missing data were considered as non-responders.  
-Figure 1: Proportion of Adult Subjects with Moderate-to-Severe AD with ≥4-point  
-Improvement on the Peak Pruritus NRS in SOLO 1a and SOLO 2a Studies  
-(FAS)b  
-SOLO 1 SOLO 2  
-a In the primary analyses of the efficacy endpoints, subjects who received rescue treatment or with missing data  
-were considered non-responders.  
+Figure 1: Proportion of Adult Subjects with Moderate-to-Severe AD with ≥4-point Improvement on the Peak Pruritus NRS in SOLO 1a and SOLO 2a Studies  
+(FAS)b SOLO 1 SOLO 2  
+a In the primary analyses of the efficacy endpoints, subjects who received rescue treatment or with missing data were considered non-responders.  
 b Full Analysis Set (FAS) includes all subjects randomized.  
 In CHRONOS, of the 421 subjects, 353 had been on study for 52 weeks at the time of data  
 analysis. Of these 353 subjects, responders at Week 52 represent a mixture of subjects who maintained their efficacy from Week 16 (e.g., 53% of DUPIXENT IGA 0 or 1 responders at  
@@ -1132,11 +1072,8 @@ results in the overall study population.
 In SOLO 1, SOLO 2, and CHRONOS, a third randomized treatment arm of DUPIXENT 300 mg  
 QW did not demonstrate additional treatment benefit over DUPIXENT 300 mg Q2W.  
 Subjects in SOLO 1 and SOLO 2 who had an IGA 0 or 1 with a reduction of ≥2 points were rerandomized into SOLO CONTINUE (NCT02395133). SOLO CONTINUE evaluated multiple  
-DUPIXENT monotherapy dose regimens for maintaining treatment response. The study included  
-subjects randomized to continue with DUPIXENT 300 mg Q2W (62 subjects) or switch to  
-placebo (31 subjects) for 36 weeks. IGA 0 or 1 responses at Week 36 were as follows: 33 (53%)  
-in the Q2W group and 3 (10%) in the placebo group.  
-Pediatric Subjects 12 Years of Age and Older with Atopic Dermatitis  
+DUPIXENT monotherapy dose regimens for maintaining treatment response. The study included subjects randomized to continue with DUPIXENT 300 mg Q2W (62 subjects) or switch to placebo (31 subjects) for 36 weeks. IGA 0 or 1 responses at Week 36 were as follows: 33 (53%) in the Q2W group and 3 (10%) in the placebo group.  
+**Clinical studies in Pediatric Subjects 12 Years of Age and Older with Atopic Dermatitis**  
 The efficacy of DUPIXENT monotherapy in pediatric subjects 12 years of age and older was  
 evaluated in a multicenter, randomized, double-blind, placebo-controlled trial (AD-1526;  
 NCT03054428) in 251 pediatric subjects 12 to 17 years of age, with moderate-to-severe AD  
@@ -1147,14 +1084,8 @@ Subjects in the DUPIXENT group with baseline weight of \<60 kg received an initi
 mg at Week 0, followed by 200 mg Q2W for 16 weeks. Subjects with baseline weight of ≥60 kg  
 received an initial dose of 600 mg at Week 0, followed by 300 mg Q2W for 16 weeks. Subjects  
 were permitted to receive rescue treatment at the discretion of the investigator. Subjects who  
-received rescue treatment were considered non-responders.
-
-In AD-1526, the mean age was 14.5 years, the median weight was 59.4 kg, 41% of subjects were  
-female, 63% were White, 15% were Asian, and 12% were Black. At baseline, 46% of subjects  
-had an IGA score of 3 (moderate AD), 54% had an IGA score of 4 (severe AD), the mean BSA  
-involvement was 57%, and 42% had received prior systemic immunosuppressants. Also, at  
-baseline, the mean EASI score was 36, and the weekly averaged Peak Pruritus NRS was 8 on a scale of 0-10. Overall, 92% of subjects had at least one co-morbid allergic condition; 66% had  
-allergic rhinitis, 54% had asthma, and 61% had food allergies.  
+received rescue treatment were considered non-responders.  
+In AD-1526, the mean age was 14.5 years, the median weight was 59.4 kg, 41% of subjects were female, 63% were White, 15% were Asian, and 12% were Black. At baseline, 46% of subjects had an IGA score of 3 (moderate AD), 54% had an IGA score of 4 (severe AD), the mean BSA involvement was 57%, and 42% had received prior systemic immunosuppressants. Also, at baseline, the mean EASI score was 36, and the weekly averaged Peak Pruritus NRS was 8 on a scale of 0-10. Overall, 92% of subjects had at least one co-morbid allergic condition; 66% had allergic rhinitis, 54% had asthma, and 61% had food allergies.  
 The primary endpoint was the proportion of subjects with an IGA 0 (clear) or 1 (almost clear)  
 and at least a 2-point improvement from baseline to Week 16\. Other evaluated outcomes  
 included the proportion of subjects with EASI-75 or EASI-90 (improvement of at least 75% or  
@@ -1168,8 +1099,9 @@ A greater proportion of subjects randomized to DUPIXENT achieved an improvement 
 Peak Pruritus NRS compared to placebo (defined as ≥4-point improvement at Week 4). See  
 Figure 2: Proportion of Pediatric Subjects 12 Years of Age and Older with Moderateto-Severe AD with ≥4-point Improvement on the Peak Pruritus NRS in AD1526a (FAS)b  
 a In the primary analyses of the efficacy endpoints, subjects who received rescue treatment or with missing data were considered non-responders.  
-b Full Analysis Set (FAS) includes all subjects randomized.  
-Pediatric Subjects 6 to 11 Years of Age with Atopic Dermatitis  
+b Full Analysis Set (FAS) includes all subjects randomized.
+
+**Clinical studies in Pediatric Subjects 6 to 11 Years of Age with Atopic Dermatitis**  
 The efficacy and safety of DUPIXENT use concomitantly with TCS in pediatric subjects was  
 evaluated in a multicenter, randomized, double-blind, placebo-controlled trial (AD-1652;  
 NCT03345914) in 367 subjects 6 to 11 years of age, with AD defined by an IGA score of 4  
@@ -1200,8 +1132,7 @@ itch as measured by the Peak Pruritus NRS (≥4-point improvement).
 Table 19 presents the results by baseline weight strata for the approved dose regimens.
 
 Table 19: Efficacy Results of DUPIXENT with Concomitant TCS in AD-1652 at Week  
-16 (FAS)a in Pediatric Subjects 6 to 11 Years of Age with AD:  
-Research examines how effective Dupixent used together with topical corticosteroids (TCS) was in children aged 6 to 11 years with atopic dermatitis after 16 weeks of treatment, with outcomes analyzed according to baseline body weight and approved dosing regimens. Children weighing less than 30 kg received Dupixent 300 mg every four weeks plus TCS, while those weighing 30 kg or more received Dupixent 200 mg every two weeks plus TCS. Results were compared with placebo plus TCS in each weight group, focusing on measures of skin clearance, reduction in eczema severity, and improvement in itch.
+16 (FAS)a in Pediatric Subjects 6 to 11 Years of Age with AD: Research examines how effective Dupixent used together with topical corticosteroids (TCS) was in children aged 6 to 11 years with atopic dermatitis after 16 weeks of treatment, with outcomes analyzed according to baseline body weight and approved dosing regimens. Children weighing less than 30 kg received Dupixent 300 mg every four weeks plus TCS, while those weighing 30 kg or more received Dupixent 200 mg every two weeks plus TCS. Results were compared with placebo plus TCS in each weight group, focusing on measures of skin clearance, reduction in eczema severity, and improvement in itch.
 
 The findings show that children treated with Dupixent plus TCS consistently achieved better outcomes than those receiving placebo plus TCS across all endpoints and weight categories. A higher proportion of treated children reached clear or almost clear skin, achieved meaningful reductions in disease severity, and experienced clinically significant itch relief. These benefits were evident in both lighter and heavier children, demonstrating that weight-based Dupixent dosing provides effective and consistent clinical improvement when added to topical therapy. Overall, the results support the use of Dupixent plus TCS as an effective treatment option for pediatric atopic dermatitis across different body weights.
 
@@ -1210,10 +1141,10 @@ the Peak Pruritus NRS compared to placebo \+ TCS (defined as ≥4-point improvem
 Week 16). See Figure 3\.  
 Figure 3: Proportion of Pediatric Subjects 6 to 11 Years of Age with AD with ≥4-point  
 Improvement on the Peak Pruritus NRS at Week 16 in AD-1652a (FAS)b  
-a In the primary analyses of the efficacy endpoints, subjects who received rescue treatment or with missing data  
-were considered non-responders.  
-b Full Analysis Set (FAS) includes all subjects randomized.  
-Pediatric Subjects 6 Months to 5 Years of Age with Atopic Dermatitis  
+a In the primary analyses of the efficacy endpoints, subjects who received rescue treatment or with missing data were considered non-responders.  
+b Full Analysis Set (FAS) includes all subjects randomized.
+
+**Pediatric Subjects 6 Months to 5 Years of Age with Atopic Dermatitis**  
 The efficacy and safety of DUPIXENT use concomitantly with TCS in pediatric subjects was  
 evaluated in a multicenter, randomized, double-blind, placebo-controlled trial (AD-1539;  
 NCT03346434) in 162 subjects 6 months to 5 years of age, with moderate-to-severe AD defined  
@@ -1234,17 +1165,14 @@ Also, at baseline the mean EASI score was 34.1, and the weekly average of daily 
 scratch/itch score was 7.6 on a scale of 0-10. Overall, 81.4% of subjects had at least one comorbid allergic condition; 68.3% had food allergies, 52.8% had other allergies, 44.1% had  
 allergic rhinitis, and 25.5% had asthma.  
 The primary endpoint was the proportion of subjects with an IGA 0 (clear) or 1 (almost clear) at  
-Week 16\. Other evaluated outcomes included the proportion of subjects with EASI-75 or EASI90 (improvement of at least 75% or 90% in EASI from baseline, respectively), and reduction in  
-itch as measured by the Worst Scratch/Itch NRS (≥4-point improvement).  
+Week 16\. Other evaluated outcomes included the proportion of subjects with EASI-75 or EASI90 (improvement of at least 75% or 90% in EASI from baseline, respectively), and reduction in itch as measured by the Worst Scratch/Itch NRS (≥4-point improvement).  
 The efficacy results at Week 16 for AD-1539 are presented in Table 20\.  
 Table 20: Efficacy Results of DUPIXENT with Concomitant TCS in AD-1539 at Week  
 16 (FAS)a in Pediatric Subjects 6 Months to 5 Years of Age with Moderateto-Severe AD  
-DUPIXENT
-
-Research presents efficacy results from the AD-1539 clinical trial, which evaluated DUPIXENT (dupilumab) treatment in very young children with atopic dermatitis—specifically those aged 6 months to 5 years with moderate-to-severe disease. The study compared outcomes between children receiving DUPIXENT plus topical corticosteroids (TCS) versus those receiving placebo plus TCS over a 16-week treatment period. The DUPIXENT dosing was weight-based: children weighing 5 to less than 15 kg received 200 mg every 4 weeks (Q4W), while those weighing 15 to less than 30 kg received 300 mg Q4W. The table shows results for the Full Analysis Set (FAS), which includes all randomized subjects.  
+DUPIXENT: Research presents efficacy results from the AD-1539 clinical trial, which evaluated DUPIXENT (dupilumab) treatment in very young children with atopic dermatitis—specifically those aged 6 months to 5 years with moderate-to-severe disease. The study compared outcomes between children receiving DUPIXENT plus topical corticosteroids (TCS) versus those receiving placebo plus TCS over a 16-week treatment period. The DUPIXENT dosing was weight-based: children weighing 5 to less than 15 kg received 200 mg every 4 weeks (Q4W), while those weighing 15 to less than 30 kg received 300 mg Q4W. The table shows results for the Full Analysis Set (FAS), which includes all randomized subjects.  
 It presents four key efficacy endpoints measuring different aspects of disease improvement. IGA 0 or 1 measures the proportion of children achieving clear or almost clear skin: 28% in the DUPIXENT group achieved this compared to only 4% in placebo, representing a 24% absolute difference. EASI-75 and EASI-90 measure 75% and 90% improvement respectively in the Eczema Area and Severity Index score—53% of DUPIXENT-treated children achieved EASI-75 versus 11% on placebo (42% difference), while 25% achieved EASI-90 versus 3% on placebo (23% difference). The Worst Scratch/Itch NRS endpoint measures meaningful itch reduction (at least 4-point improvement on a scratch/itch scale): 48% of DUPIXENT patients achieved this compared to 9% on placebo (39% difference). Across all measures, DUPIXENT demonstrated substantially superior efficacy compared to placebo, with the 95% confidence intervals confirming these differences were statistically significant and clinically meaningful in this very young pediatric population.
 
-**Atopic Dermatitis with Hand and/or Foot Involvement**  
+**Clinical studies in Atopic Dermatitis with Hand and/or Foot Involvement**  
 The efficacy and safety of DUPIXENT was evaluated in a 16-week, multicenter, randomized,  
 double-blind, parallel-group, placebo-controlled trial (Liberty-AD-HAFT; NCT04417894) in  
 133 adult and pediatric subjects 12 to 17 years of age with atopic dermatitis with moderate-tosevere hand and/or foot involvement, defined by an established diagnosis of atopic dermatitis and screening to rule out irritant and allergic contact dermatitis through history and appropriate patch testing, and by an IGA (hand and foot) score ≥3 (scale of 0 to 4\) and a hand and foot Peak Pruritus Numeric Rating Scale (NRS) score for maximum itch intensity ≥4 (scale of 0 to 10).  
@@ -1267,13 +1195,15 @@ The efficacy results at Week 16 for Liberty-AD-HAFT are presented in Table 21\.
 Table 21: Efficacy Results of DUPIXENT in Liberty-AD-HAFT at Week 16 (FAS)a in  
 Adult and Pediatric Subjects 12 Years of Age and Older with AD with
 
-**Moderate-to-Severe Hand and/or Foot Involvement**  
+**Clinical studies in Moderate-to-Severe Hand and/or Foot Involvement**  
 Research presents efficacy results from the Liberty-AD-HAFT trial, which evaluated DUPIXENT in adult and pediatric patients aged 12 years and older with atopic dermatitis affecting moderate-to-severe hand and/or foot involvement. Hand and foot atopic dermatitis can be particularly debilitating because these areas are constantly used in daily activities, and the thick skin in these locations can be especially challenging to treat effectively. The trial compared DUPIXENT against placebo at week 16, with results reported for the Full Analysis Set (FAS), which includes all randomized subjects. The DUPIXENT group included 67 patients receiving weight-based dosing, while 66 patients received placebo.  
 It shows two co-primary efficacy endpoints. The first endpoint is IGA (hand and foot) 0 or 1, which measures the proportion of patients achieving clear or almost clear skin specifically on their hands and feet. In the DUPIXENT group, 40% of patients (27 out of 67\) achieved this outcome compared to only 17% (11 out of 66\) in the placebo group, representing a statistically significant difference of 24% (95% confidence interval: 9%, 38%). This means DUPIXENT more than doubled the likelihood of achieving clear or nearly clear hands and feet compared to standard treatment alone. The second co-primary endpoint measured improvement (reduction) of weekly averaged hand and foot Peak Pruritus NRS ≥4, which assesses meaningful itch relief specifically in the hands and feet using a numerical rating scale where patients rate their worst itch daily. A 4-point or greater reduction is considered clinically meaningful—representing a substantial decrease in one of the most troublesome symptoms. In the DUPIXENT group, 52% of patients achieved this level of itch improvement compared to only 14% in the placebo group, yielding a 39% difference (95% CI: 24%, 53%)—meaning DUPIXENT increased the likelihood of achieving meaningful itch relief by nearly fourfold.  
 The research  provides important details about the study design and analysis. The responder definition for IGA clarifies that achieving a score of 0 or 1 means "clear" or "almost clear" skin. Subjects who required rescue treatment (indicating their initial therapy wasn't working adequately) or had missing data were conservatively considered non-responders in the analysis, which is a rigorous statistical approach that doesn't artificially inflate efficacy results. The dosing regimen varied by patient characteristics: adults received a loading dose of 600 mg subcutaneous (SC) followed by 300 mg every 2 weeks; pediatric patients aged 12-17 years with body weight ≥60 kg received a loading dose of 400 mg followed by 200 mg Q2W; and those weighing less than 60 kg received the higher dose of 300 mg Q2W (or alternatively a loading dose of 400 mg SC followed by 200 mg SC Q2W for patients under 60 kg). This weight-based approach ensures appropriate drug exposure across different body sizes while maintaining efficacy.  
 These results are particularly significant because hand and foot atopic dermatitis is notoriously difficult to treat, often requiring potent topical therapies, occlusive dressings, and sometimes systemic treatments. The fact that DUPIXENT achieved 40% clear/almost clear rates and 52% meaningful itch reduction in just 16 weeks represents substantial clinical benefit for patients whose quality of life is severely impacted by chronic hand and foot eczema. The ability to use hands and feet without pain, cracking, itching, or visible lesions has profound implications for work productivity, social functioning, and overall well-being—making these outcomes highly meaningful to patients beyond just the numerical improvements shown in the table.
 
-**14.2 Asthma**  
+---
+
+**14.2 Clinical studies in Asthma**  
 The asthma development program for patients aged 12 years and older included three  
 randomized, double-blind, placebo-controlled, parallel-group, multicenter trials (DRI12544  
 (NCT01854047), QUEST (NCT02414854), and VENTURE (NCT02528214)) of 24 to 52 weeks  
@@ -1323,7 +1253,7 @@ The demographics and baseline characteristics of these 3 trials are provided in 
 Table 22: Research shows that the demographic and baseline characteristics of participants enrolled in three major asthma clinical trials: DRI12544 (N=776 participants), QUEST (N=1902 participants), and VENTURE (N=210 participants). These baseline characteristics are important for understanding the patient populations studied and ensuring the trials enrolled similar types of patients with comparable disease severity, which helps in interpreting and comparing results across studies.  
 The participants across all three trials were remarkably similar in their key characteristics. The average age ranged from 48 to 51 years, with roughly 61-63% being female and the vast majority (83-94%) being White. All participants had long-standing asthma disease, with an average duration of about 20-22 years. Most were non-smokers (77-81%), and they experienced frequent asthma exacerbations, averaging 2.1-2.2 exacerbations in the previous year. Importantly, about half of the participants in each trial (50-52%) were using high-dose inhaled corticosteroids (ICS), indicating severe, difficult-to-control asthma. Their lung function was significantly impaired, with mean pre-dose FEV₁ (a measure of how much air can be forcefully exhaled in one second) ranging from 1.58 to 1.84 liters, which corresponded to only 52-61% of their predicted normal values. The table also shows biomarkers of type 2 inflammation: Mean FeNO (fractional exhaled nitric oxide, a marker of airway inflammation) ranged from 35-39 ppb, mean total IgE levels were elevated at 431-435 IU/mL, and mean blood eosinophil counts (a type of white blood cell associated with allergic inflammation) were substantially elevated at 350-360 cells/mcL. Additionally, 72-78% of participants had a history of atopic conditions (such as atopic dermatitis, nasal polyposis, or allergic rhinitis), highlighting the allergic nature of their asthma. Overall, these characteristics confirm that all three trials enrolled patients with moderate-to-severe, persistent asthma with evidence of type 2 inflammation, making them appropriate candidates for biologic therapy targeting this inflammatory pathway.
 
-Exacerbations in Subjects with Asthma  
+**Exacerbations in Subjects with Asthma**  
 DRI12544 and QUEST evaluated the frequency of severe asthma exacerbations defined as  
 deterioration of asthma requiring the use of systemic corticosteroids for at least 3 days or  
 hospitalization or emergency room visit due to asthma that required systemic corticosteroids. In  
@@ -1365,8 +1295,9 @@ Placebo for 200 mg O2W 148 116 100 84 72 52
 Figure 6: Kaplan Meier Incidence Curve for Time to First Severe Exacerbation in  
 Subjects with Moderate-to-Severe Asthma with Baseline Blood Eosinophils  
 ≥300 cells/mcL (QUEST)a  
-a At the time of the database lock, not all subjects had completed Week 52  
-Lung Function in Subjects with Asthma  
+a At the time of the database lock, not all subjects had completed Week 52
+
+**Lung Function in Subjects with Asthma**  
 Significant increases in pre-bronchodilator FEV1 were observed at Week 12 for DRI12544 and  
 QUEST in the primary analysis populations (subjects with baseline blood eosinophil count of  
 ≥300 cells/mcL in DRI12544 and the overall population in QUEST). In the overall population in  
@@ -1380,21 +1311,17 @@ Improvements in FEV1 by baseline blood eosinophils and baseline FeNO for QUEST a
 in Figure 7 and 8, respectively. Subgroup analysis of DRI12544 and QUEST demonstrated  
 greater improvement in subjects with higher baseline blood eosinophils (≥150 cells/mcL) or  
 FeNO (≥25 ppb). In subjects with baseline blood eosinophil count \<150 cells/mcL and FeNO  
-\<25 ppb, similar differences in FEV1 were observed between DUPIXENT and placebo.  
-Table 24: Mean Change from Baseline and Difference vs Placebo in PreBronchodilator FEV1 at Week 12 in Subjects with Moderate-to-Severe  
-Research evaluates how Dupixent improved lung function in people with moderate-to-severe asthma after 12 weeks of treatment, based on data from the DRI12544 and QUEST clinical studies. The analysis focuses on patients with elevated blood eosinophil levels (≥300 cells/µL), a group commonly associated with more severe airway inflammation. Two Dupixent dosing regimens—200 mg every two weeks and 300 mg every two weeks—were assessed and compared with placebo, using the change in pre-bronchodilator FEV₁ as a measure of lung function improvement.
+\<25 ppb, similar differences in FEV1 were observed between DUPIXENT and placebo.
 
-The results show that patients treated with Dupixent experienced greater improvements in lung function than those receiving placebo in both studies and across both doses. Increases in FEV₁ were consistently higher with Dupixent, and the differences versus placebo were clinically meaningful and supported by confidence intervals that favored active treatment. These findings were similar in both the DRI12544 and QUEST trials, demonstrating a reproducible and dose-consistent benefit. Overall, the data indicate that Dupixent leads to significant early improvement in breathing capacity in patients with eosinophilic moderate-to-severe asthma compared with placebo.
+Table 24: Mean Change from Baseline and Difference vs Placebo in PreBronchodilator FEV1 at Week 12 in Subjects with Moderate-to-Severe: Research evaluates how Dupixent improved lung function in people with moderate-to-severe asthma after 12 weeks of treatment, based on data from the DRI12544 and QUEST clinical studies. The analysis focuses on patients with elevated blood eosinophil levels (≥300 cells/µL), a group commonly associated with more severe airway inflammation. Two Dupixent dosing regimens—200 mg every two weeks and 300 mg every two weeks—were assessed and compared with placebo, using the change in pre-bronchodilator FEV₁ as a measure of lung function improvement. The results show that patients treated with Dupixent experienced greater improvements in lung function than those receiving placebo in both studies and across both doses. Increases in FEV₁ were consistently higher with Dupixent, and the differences versus placebo were clinically meaningful and supported by confidence intervals that favored active treatment. These findings were similar in both the DRI12544 and QUEST trials, demonstrating a reproducible and dose-consistent benefit. Overall, the data indicate that Dupixent leads to significant early improvement in breathing capacity in patients with eosinophilic moderate-to-severe asthma compared with placebo.
 
 Figure 7: LS Mean Difference in Change from Baseline vs Placebo to Week 12 in PreBronchodilator FEV1 across Baseline Blood Eosinophil Counts (cells/mcL) in  
 Subjects with Moderate-to-Severe Asthma (QUEST)  
 Figure 8: LS Mean Difference in Change from Baseline vs Placebo to Week 12 in Prebronchodilator FEV1 across Baseline FeNO (ppb) in Subjects with Moderateto-Severe Asthma (QUEST)  
 Figure 9: Mean Change from Baseline in Pre-Bronchodilator FEV1 (L) Over Time in  
 Subjects with Moderate-to-Severe Asthma with Baseline Blood Eosinophils  
-≥300 cells/mcL (QUEST)  
-Additional Secondary Endpoints in Asthma Trial (QUEST)  
-ACQ-5 and AQLQ(S) were assessed in QUEST at 52 weeks. The responder rate was defined as  
-an improvement in score of 0.5 or more (scale range 0-6 for ACQ-5 and 1-7 for AQLQ(S)).  
+≥300 cells/mcL (QUEST) Additional Secondary Endpoints in Asthma Trial (QUEST)  
+ACQ-5 and AQLQ(S) were assessed in QUEST at 52 weeks. The responder rate was defined as an improvement in score of 0.5 or more (scale range 0-6 for ACQ-5 and 1-7 for AQLQ(S)).  
 • The ACQ-5 responder rate for DUPIXENT 200 mg and 300 mg Q2W in the overall  
 population was 69% vs 62% placebo (odds ratio 1.37; 95% CI: 1.01, 1.86) and 69% vs  
 63% placebo (odds ratio 1.28; 95% CI: 0.94, 1.73), respectively; and the AQLQ(S)  
@@ -1405,8 +1332,9 @@ baseline blood eosinophils ≥300 cells/mcL was 75% vs 67% placebo (odds ratio: 
 95% CI: 0.90, 2.35) and 71% vs 64% placebo (odds ratio: 1.39; 95% CI: 0.88, 2.19),  
 respectively; and the AQLQ(S) responder rates were 71% vs 55% placebo (odds ratio:  
 2.02; 95% CI: 1.24, 3.32) and 65% vs 55% placebo (odds ratio: 1.79; 95% CI: 1.13,  
-2.85), respectively.  
-Oral Corticosteroid Reduction in Asthma Trial (VENTURE)  
+2.85), respectively.
+
+**Oral Corticosteroid Reduction in Asthma Trial (VENTURE)**  
 VENTURE evaluated the effect of DUPIXENT on reducing the use of maintenance oral  
 corticosteroids. The baseline mean oral corticosteroid dose was 12 mg in the placebo group and  
 11 mg in the group receiving DUPIXENT. The primary endpoint was the percent reduction from  
@@ -1421,20 +1349,12 @@ of subjects with a mean final dose less than 5 mg at Week 24 was 72% for DUPIXEN
 for placebo (odds ratio 4.48 95% CI: 2.39, 8.39). A total of 54 (52%) subjects receiving  
 DUPIXENT versus 31 (29%) subjects in the placebo group had a 100% reduction in their OCS  
 dose.  
-In this 24-week trial, asthma exacerbations (defined as a temporary increase in oral corticosteroid  
-dose for at least 3 days) were lower in subjects receiving DUPIXENT compared with those  
-receiving placebo (annualized rate 0.65 and 1.60 for the DUPIXENT and placebo group,  
-respectively; rate ratio 0.41 \[95% CI 0.26, 0.63\]) and improvement in pre-bronchodilator FEV1  
-from baseline to Week 24 was greater in subjects receiving DUPIXENT compared with those  
-receiving placebo (LS mean difference for DUPIXENT versus placebo of 0.22 L \[95% CI: 0.09  
-to 0.34 L\]). Effects on lung function and on oral steroid and exacerbation reduction were similar  
-irrespective of baseline blood eosinophil levels. The ACQ-5 and AQLQ(S) were also assessed in  
-VENTURE and showed improvements similar to those in QUEST.  
-Pediatric Subjects 6 to 11 Years of Age with Asthma  
+In this 24-week trial, asthma exacerbations (defined as a temporary increase in oral corticosteroid dose for at least 3 days) were lower in subjects receiving DUPIXENT compared with those receiving placebo (annualized rate 0.65 and 1.60 for the DUPIXENT and placebo group, respectively; rate ratio 0.41 \[95% CI 0.26, 0.63\]) and improvement in pre-bronchodilator FEV1 from baseline to Week 24 was greater in subjects receiving DUPIXENT compared with those receiving placebo (LS mean difference for DUPIXENT versus placebo of 0.22 L \[95% CI: 0.09 to 0.34 L\]). Effects on lung function and on oral steroid and exacerbation reduction were similar irrespective of baseline blood eosinophil levels. The ACQ-5 and AQLQ(S) were also assessed in VENTURE and showed improvements similar to those in QUEST.
+
+**Pediatric Subjects 6 to 11 Years of Age with Asthma**  
 The efficacy and safety of DUPIXENT in pediatric subjects was evaluated in a 52-week  
 multicenter, randomized, double-blind, placebo-controlled study (VOYAGE; NCT02948959) in  
-408 subjects 6 to 11 years of age, with moderate-to-severe asthma on a medium or high-dose ICS and a second controller medication or high-dose ICS alone. Subjects were required to have a  
-history of 1 or more asthma exacerbation(s) that required treatment with systemic corticosteroids or emergency department visit or hospitalization for the treatment of asthma in the year prior to trial entry. Subjects were randomized to DUPIXENT (N=273) or matching placebo (N=135) every 2 weeks based on body weight \<30 kg (100 mg Q2W) or ≥30 kg (200 mg Q2W). The effectiveness of DUPIXENT 300 mg Q4W was extrapolated from efficacy of 100 mg Q2W in VOYAGE with support from population pharmacokinetic analyses showing higher drug exposure levels with 300 mg Q4W \[see Pediatric Use (8.4) and Pharmacokinetics (12.3)\].  
+408 subjects 6 to 11 years of age, with moderate-to-severe asthma on a medium or high-dose ICS and a second controller medication or high-dose ICS alone. Subjects were required to have a history of 1 or more asthma exacerbation(s) that required treatment with systemic corticosteroids or emergency department visit or hospitalization for the treatment of asthma in the year prior to trial entry. Subjects were randomized to DUPIXENT (N=273) or matching placebo (N=135) every 2 weeks based on body weight \<30 kg (100 mg Q2W) or ≥30 kg (200 mg Q2W). The effectiveness of DUPIXENT 300 mg Q4W was extrapolated from efficacy of 100 mg Q2W in VOYAGE with support from population pharmacokinetic analyses showing higher drug exposure levels with 300 mg Q4W \[see Pediatric Use (8.4) and Pharmacokinetics (12.3)\].  
 The primary endpoint was the annualized rate of severe asthma exacerbation events during the  
 52-week placebo-controlled period. Severe asthma exacerbations were defined as deterioration  
 of asthma requiring the use of systemic corticosteroids for at least 3 days or hospitalization or  
@@ -1457,16 +1377,13 @@ during the 52-week treatment period compared to placebo in populations with an e
 phenotype as indicated by elevated blood eosinophils and/or the population with elevated FeNO.  
 Subgroup analyses for results of DUPIXENT treatment based upon either baseline eosinophil  
 level or baseline FeNO level were similar to the pediatric (12 to 17 years of age) and adult trials  
-and are described for the adult and pediatric (12 to 17 years of age) asthma population above. In  
-subjects with baseline blood eosinophil count \<150 cells/mcL and FeNO \<20 ppb, similar severe  
-asthma exacerbation rates were observed between DUPIXENT and placebo.  
+and are described for the adult and pediatric (12 to 17 years of age) asthma population above. In subjects with baseline blood eosinophil count \<150 cells/mcL and FeNO \<20 ppb, similar severe asthma exacerbation rates were observed between DUPIXENT and placebo.  
 Significant improvements in percent predicted pre-bronchodilator FEV1 were observed at Week  
 12\. Significant improvements in percent predicted FEV1 were observed as early as Week 2 and  
 were maintained through Week 52 in VOYAGE (Figure 10).  
 The efficacy results for VOYAGE are presented in Table 26\.  
 Table 26: Efficacy Results of DUPIXENT in Pediatric Subjects 6 to 11 Years of Age  
-with Asthma (VOYAGE)  
-It presents key efficacy results from the VOYAGE trial, which evaluated DUPIXENT in patients with moderate-to-severe asthma who had baseline blood eosinophil counts of 300 cells/mL or higher. The VOYAGE trial is part of the comprehensive clinical development program for DUPIXENT in asthma, and this analysis focuses specifically on the patient population with type 2 eosinophilic inflammation—the group most likely to benefit from treatment based on findings from the earlier QUEST and DRI12544 trials. The table examines two primary efficacy endpoints: the rate of severe asthma exacerbations over 52 weeks and the improvement in lung function (measured as percent predicted FEV₁) at week 12\.  
+with Asthma (VOYAGE) \- It presents key efficacy results from the VOYAGE trial, which evaluated DUPIXENT in patients with moderate-to-severe asthma who had baseline blood eosinophil counts of 300 cells/mL or higher. The VOYAGE trial is part of the comprehensive clinical development program for DUPIXENT in asthma, and this analysis focuses specifically on the patient population with type 2 eosinophilic inflammation—the group most likely to benefit from treatment based on findings from the earlier QUEST and DRI12544 trials. The table examines two primary efficacy endpoints: the rate of severe asthma exacerbations over 52 weeks and the improvement in lung function (measured as percent predicted FEV₁) at week 12\.  
 For the exacerbation endpoint, the trial enrolled 175 patients who received DUPIXENT and 84 patients who received placebo. DUPIXENT was dosed at 300 mg every 2 weeks for patients weighing 30 kg or more, and 100 mg every 2 weeks for those under 30 kg. The annualized severe exacerbation rate was 0.24 in the DUPIXENT group compared to 0.67 in the placebo group, with 95% confidence intervals of (0.16, 0.35) and (0.47, 0.95) respectively. This translates to a rate ratio of 0.36 (95% CI: 0.22, 0.56), meaning DUPIXENT reduced severe exacerbations by approximately 64% compared to placebo in this high-eosinophil population. This substantial reduction in exacerbations is consistent with the benefits observed in QUEST and DRI12544, reinforcing that patients with elevated eosinophils consistently experience dramatic reductions in asthma attacks when treated with DUPIXENT.  
 For the lung function endpoint, the table shows the mean change from baseline in percent predicted FEV₁ at week 12\. In the DUPIXENT group (168 patients), the least squares mean improvement from baseline was 10.15%, compared to only 4.83% in the placebo group (80 patients). This resulted in a least squares mean difference of 5.32% (95% CI: 1.76, 8.88) favoring DUPIXENT. This improvement is clinically meaningful, as it represents approximately a 5% greater improvement in lung function capacity beyond what standard therapy achieves. The note at the bottom indicates that these efficacy results were from pre-specified primary analyses conducted for the VOYAGE trial in the United States, and the underlying data and methodology align with what was observed in the broader international trials. Together, these results demonstrate that DUPIXENT provides consistent, clinically significant benefits in both preventing severe exacerbations and improving lung function in patients with type 2 eosinophilic asthma across multiple clinical trials and geographic regions.
 
@@ -1478,7 +1395,9 @@ proportion of subjects with a response in ACQ-7-IA (80.6% versus 64.3% for place
 OR of 2.79 (95% CI: 1.43, 5.44), and in PAQLQ(S)-IA (72.8% versus 63.0% for placebo) with  
 an OR of 1.84 (95% CI: 0.92, 3.65) at Week 24\.
 
-**14.3 Chronic Rhinosinusitis with Nasal Polyps**  
+---
+
+**14.3 Clinical studies in Chronic Rhinosinusitis with Nasal Polyps**  
 The efficacy of DUPIXENT as an add-on maintenance treatment in adults with inadequately  
 controlled chronic rhinosinusitis with nasal polyps (CRSwNP) was evaluated in two randomized,  
 double-blind, parallel-group, multicenter, placebo-controlled studies (SINUS-24  
@@ -1494,16 +1413,11 @@ was scored reflectively by the subject every morning on a 0-3 scale (0=no sympto
 symptoms, 2=moderate symptoms, 3=severe symptoms). SNOT-22 includes 22 items assessing symptoms and symptom impact associated with CRSwNP with each item scored from 0 (no problem) to 5 (problem as bad as it can be) with a global score ranging from 0 to 110\. SNOT-22 had a 2 week recall period. In the pooled efficacy results, the reduction in the proportion of subjects rescued with systemic corticosteroids and/or sino-nasal surgery (up to Week 52\) were evaluated.  
 The demographics and baseline characteristics of these 2 trials are provided in Table 27 below.  
 Table 27: Demographics and Baseline Characteristics of Adult Subjects in CRSwNP  
-Trials:   
-Research describes the demographics and baseline disease characteristics of patients enrolled in the SINUS-24 and SINUS-52 clinical studies, which evaluated treatment in adults with chronic rhinosinusitis with nasal polyps (CRSwNP). Participants in both studies were typically middle-aged adults, with average ages around 50 years, and a majority were male. Most patients had lived with CRSwNP for over a decade, and a large proportion had undergone at least one prior sinus surgery, reflecting a population with long-standing and difficult-to-treat disease. Many patients had also required systemic corticosteroids in the two years before enrollment, further indicating significant disease burden.
-
-Baseline clinical assessments show moderate-to-severe disease activity at study entry. Patients had high nasal polyp scores, substantial nasal congestion, marked sinus involvement on CT scans, and significant loss of smell, all of which are hallmarks of severe CRSwNP. Quality-of-life scores were also notably impaired. Markers of type 2 inflammation were elevated, with increased blood eosinophil counts and IgE levels, and a high prevalence of atopic conditions, including asthma and NSAID-exacerbated respiratory disease. Overall, these characteristics demonstrate that the SINUS-24 and SINUS-52 studies enrolled a severely affected, highly comorbid CRSwNP population, providing important context for interpreting treatment outcomes in these trials.
+Trials:  Research describes the demographics and baseline disease characteristics of patients enrolled in the SINUS-24 and SINUS-52 clinical studies, which evaluated treatment in adults with chronic rhinosinusitis with nasal polyps (CRSwNP). Participants in both studies were typically middle-aged adults, with average ages around 50 years, and a majority were male. Most patients had lived with CRSwNP for over a decade, and a large proportion had undergone at least one prior sinus surgery, reflecting a population with long-standing and difficult-to-treat disease. Many patients had also required systemic corticosteroids in the two years before enrollment, further indicating significant disease burden. Baseline clinical assessments show moderate-to-severe disease activity at study entry. Patients had high nasal polyp scores, substantial nasal congestion, marked sinus involvement on CT scans, and significant loss of smell, all of which are hallmarks of severe CRSwNP. Quality-of-life scores were also notably impaired. Markers of type 2 inflammation were elevated, with increased blood eosinophil counts and IgE levels, and a high prevalence of atopic conditions, including asthma and NSAID-exacerbated respiratory disease. Overall, these characteristics demonstrate that the SINUS-24 and SINUS-52 studies enrolled a severely affected, highly comorbid CRSwNP population, providing important context for interpreting treatment outcomes in these trials.
 
 Clinical Response (SINUS-24 and SINUS-52)  
 The results for primary endpoints in CRSwNP studies are presented in Table 28\.  
-Table 28: Results of the Primary Endpoints in CRSwNP Trials  
-SINUS-24 SINUS-52  
-Research  presents results from two clinical trials, SINUS-24 and SINUS-52, which evaluated DUPIXENT in patients with chronic rhinosinusitis with nasal polyps (CRSwNP). Chronic rhinosinusitis with nasal polyps is a chronic inflammatory condition of the sinuses and nasal passages characterized by tissue swelling and the growth of polyps (benign growths), leading to nasal congestion, loss of smell, facial pressure, and nasal discharge. Like atopic dermatitis and asthma, CRSwNP can be driven by type 2 inflammation, making it another potential target for DUPIXENT therapy. The table shows the primary efficacy endpoints measured at week 24 in both trials: NPS (nasal polyps score, which measures polyp size via endoscopic examination) and NC (nasal congestion score, a patient-reported symptom measure). Lower scores indicate improvement for both endpoints, so negative changes from baseline represent clinical benefit.  
+Table 28: Results of the Primary Endpoints in CRSwNP Trials SINUS-24 SINUS-52 \- Research  presents results from two clinical trials, SINUS-24 and SINUS-52, which evaluated DUPIXENT in patients with chronic rhinosinusitis with nasal polyps (CRSwNP). Chronic rhinosinusitis with nasal polyps is a chronic inflammatory condition of the sinuses and nasal passages characterized by tissue swelling and the growth of polyps (benign growths), leading to nasal congestion, loss of smell, facial pressure, and nasal discharge. Like atopic dermatitis and asthma, CRSwNP can be driven by type 2 inflammation, making it another potential target for DUPIXENT therapy. The table shows the primary efficacy endpoints measured at week 24 in both trials: NPS (nasal polyps score, which measures polyp size via endoscopic examination) and NC (nasal congestion score, a patient-reported symptom measure). Lower scores indicate improvement for both endpoints, so negative changes from baseline represent clinical benefit.  
 The trials had similar designs but different durations (SINUS-24 was 24 weeks, SINUS-52 was 52 weeks), and both compared DUPIXENT 300 mg every 2 weeks against placebo. In SINUS-24, 133 patients received placebo and 143 received DUPIXENT; in SINUS-52, 153 received placebo and 150 received DUPIXENT. For the nasal polyps score in SINUS-24, the placebo group showed minimal change from baseline (baseline mean 5.86, least squares mean change 0.17), while the DUPIXENT group experienced substantial polyp reduction (baseline mean 5.64, LS mean change \-1.89). This resulted in an LS mean difference of \-2.06 points (95% CI: \-2.43, \-1.69) favoring DUPIXENT, indicating significant polyp shrinkage. Similarly, in SINUS-52, placebo showed minimal change (baseline 5.96, change 0.10), while DUPIXENT achieved marked reduction (baseline 6.18, change \-1.71), with an LS mean difference of \-1.80 (95% CI: \-2.10, \-1.51). These reductions of approximately 2 points on the polyp score scale represent clinically meaningful shrinkage of nasal polyps that typically require surgical removal when medical therapy fails.  
 For nasal congestion—one of the most bothersome symptoms for patients—similar patterns emerged. In SINUS-24, the placebo group showed essentially no improvement (baseline 2.45, change \-0.45), while DUPIXENT patients experienced significant relief (baseline 2.26, change \-1.34), with an LS mean difference of \-0.89 (95% CI: \-1.07, \-0.71). In SINUS-52, placebo again showed minimal benefit (baseline 2.38, change \-0.38), while DUPIXENT provided substantial symptom relief (baseline 2.46, change \-1.25), with an LS mean difference of \-0.87 (95% CI: \-1.03, \-0.71). These improvements represent approximately a one-point reduction on the congestion scale beyond placebo, translating to meaningful relief from the constant nasal blockage that severely impacts quality of life in CRSwNP patients. The consistency of results across both trials and the statistical significance of all comparisons (as evidenced by confidence intervals that don't cross zero) demonstrate that DUPIXENT reliably reduces both the objective disease burden (polyp size) and the subjective symptom burden (nasal congestion) in patients with CRSwNP. The footnote mentions that additional significant efficacy was observed regarding bilateral endoscopic NPS scores at both week 24 and week 52 in SINUS-52, further supporting the comprehensive benefits of DUPIXENT in this indication.
 
@@ -1554,7 +1468,9 @@ and without prior surgery.
 In subjects with co-morbid asthma, improvements in pre-bronchodilator FEV1 were similar to  
 subjects in the asthma program.
 
-**14.4 Eosinophilic Esophagitis**  
+---
+
+**14.4 Clinical studies in Eosinophilic Esophagitis**  
 Adult and Pediatric Subjects 12 Years of Age and Older with EoE  
 A single randomized, double-blind, parallel-group, multicenter, placebo-controlled trial,  
 including two 24-week treatment periods (Study EoE-1 Parts A and B) was conducted in adult  
@@ -1581,10 +1497,9 @@ In Part B, which used the less frequent dosing regimen (300 mg every 2 weeks), 8
 In Parts A and B, a greater proportion of subjects randomized to DUPIXENT achieved  
 histological remission (peak esophageal intraepithelial eosinophil count ≤6 eos/hpf) compared to  
 placebo. Treatment with DUPIXENT also resulted in a significant improvement in LS mean  
-change in DSQ score compared to placebo at Week 24\. The results of the anchor-based analyses  
-that incorporated the subjects’ perspectives indicated that the observed improvement in  
-dysphagia from Parts A and B is representative of a clinically meaningful within-subject  
-improvement.  
+change in DSQ score compared to placebo at Week 24\. The results of the anchor-based analyses that incorporated the subjects’ perspectives indicated that the observed improvement in dysphagia from Parts A and B is representative of a clinically meaningful within-subject  
+improvement.
+
 Pediatric Subjects 1 to 11 Years of Age, Weighing at Least 15 kg, with EoE  
 The efficacy and safety of DUPIXENT was evaluated in pediatric subjects 1 to 11 years of age,  
 weighing at least 15 kg, with EoE in a randomized, blinded, parallel-group, multicenter trial  
@@ -1608,8 +1523,7 @@ The primary efficacy endpoint in Part A was the proportion of subjects achieving
 remission defined as peak esophageal intraepithelial eosinophil count of ≤6 eos/hpf at Week 16\.  
 Efficacy results for Part A are presented in Table 30\.  
 Table 30: Efficacy Results of DUPIXENT at Week 16 in Subjects 1 to 11 Years of Age  
-with EoE, Weighing at Least 15 kg (Study EoE-2 Part A)  
-Research shows  efficacy results from Study EoE-2 Part A, which evaluated DUPIXENT in a pediatric population aged 1 to 11 years with eosinophilic esophagitis (EoE) and weighing at least 15 kg. This represents an important extension of DUPIXENT's clinical development program into younger children with EoE, a condition previously only studied in adolescents and adults aged 12 years and older. EoE is a chronic immune-mediated inflammatory disease of the esophagus characterized by accumulation of eosinophils in the esophageal tissue, leading to symptoms such as feeding difficulties, vomiting, abdominal pain, food refusal, failure to thrive, and in older children, difficulty swallowing. The study compared DUPIXENT against placebo at week 16, with 32 patients receiving DUPIXENT and 29 receiving placebo.  
+with EoE, Weighing at Least 15 kg (Study EoE-2 Part A) \- Research shows  efficacy results from Study EoE-2 Part A, which evaluated DUPIXENT in a pediatric population aged 1 to 11 years with eosinophilic esophagitis (EoE) and weighing at least 15 kg. This represents an important extension of DUPIXENT's clinical development program into younger children with EoE, a condition previously only studied in adolescents and adults aged 12 years and older. EoE is a chronic immune-mediated inflammatory disease of the esophagus characterized by accumulation of eosinophils in the esophageal tissue, leading to symptoms such as feeding difficulties, vomiting, abdominal pain, food refusal, failure to thrive, and in older children, difficulty swallowing. The study compared DUPIXENT against placebo at week 16, with 32 patients receiving DUPIXENT and 29 receiving placebo.  
 The primary efficacy endpoint was the proportion of subjects achieving histological remission, defined as a peak esophageal intraepithelial eosinophil count of 6 or fewer eosinophils per high-power field (eos/hpf). This threshold represents near-normalization of the esophageal tissue, as healthy esophageal tissue typically has essentially no eosinophils, while active EoE is characterized by dense eosinophilic infiltration (often 15 or more eos/hpf, and sometimes hundreds). The results were striking: 21 out of 32 patients (65.6%) in the DUPIXENT group achieved histological remission compared to only 1 out of 29 patients (3.4%) in the placebo group. This represents a difference of 62.0 percentage points (95% confidence interval: 44.00, 79.95), meaning DUPIXENT increased the likelihood of achieving tissue remission by approximately 19-fold compared to placebo. This dramatic effect demonstrates that DUPIXENT is highly effective at resolving the underlying eosinophilic inflammation in young children with EoE.  
 The footnotes provide critical context about the study design and dosing. DUPIXENT was administered using tiered dosing regimens based on body weight: children weighing 15 kg to less than 30 kg received 200 mg every 2 weeks (Q2W), while those weighing 30 kg to less than 60 kg received 300 mg Q2W. The footnote explicitly notes that the 300 mg Q2W dosing regimen used in this study is lower than the recommended dosage for DUPIXENT in subjects weighing 30 kg or more (as outlined in the Dosage and Administration section 2.6). This is an important caveat suggesting that the approved dosing may differ from what was studied in this particular trial, likely reflecting dose optimization that occurred during the development program. The second footnote clarifies the statistical methodology: the difference in percentages was estimated using the Mantel-Haenszel method, adjusting for baseline weight group (≥15 to \<30 kg versus ≥30 to \<60 kg), which is an appropriate stratified analysis approach that accounts for the fact that different weight groups received different doses.  
 These results are particularly meaningful for several reasons. First, EoE in young children can significantly impact growth and development, as the disease often manifests as feeding difficulties, food aversion, and nutritional deficiencies. Achieving histological remission means reducing the chronic inflammation that causes these symptoms and complications. Second, the 65.6% remission rate at just 16 weeks represents rapid and substantial disease control in a population where treatment options have been limited. Third, the consistency of DUPIXENT's efficacy across age groups—from toddlers and young children (this study) to adolescents and adults (previous trials showing approximately 60% histological remission)—demonstrates that the underlying type 2 inflammatory mechanism driving EoE is similar across the age spectrum and equally responsive to IL-4/IL-13 blockade. Finally, for families dealing with a young child who has EoE, the prospect of achieving tissue healing and symptom relief with a targeted biologic therapy that addresses the root cause of inflammation represents a significant advancement in care, potentially avoiding the need for prolonged restrictive diets or chronic use of swallowed topical corticosteroids, which have been the mainstay of EoE treatment.
@@ -1620,8 +1534,11 @@ in Part B.
 In Study EoE-2 Part A, an observer-reported outcome, the Pediatric EoE Sign/Symptom  
 Questionnaire-Caregiver (PESQ-C), was used to measure signs of EoE. A greater decrease in the  
 proportion of days with 1 or more signs of EoE (based on the PESQ-C) was observed for  
-subjects treated with DUPIXENT compared to placebo after 16 weeks of treatment.  
-14.5 Prurigo Nodularis  
+subjects treated with DUPIXENT compared to placebo after 16 weeks of treatment.
+
+---
+
+**14.5 Clinical studies in Prurigo Nodularis**  
 The efficacy of DUPIXENT in adults with prurigo nodularis (PN) was evaluated in two 24-week  
 randomized, double-blind, placebo-controlled, multicenter, parallel-group trials (PRIME  
 (NCT04183335) and PRIME 2 (NCT04202679)). These trials enrolled 311 adult subjects with  
@@ -1656,39 +1573,31 @@ Over Time in PRIME and PRIME2
 
 Figure 16: Proportion of Adult Subjects with IGA PN-S 0 or 1 Over Time in PRIME  
 and PRIME 2  
-The efficacy data did not show differential treatment effect across demographic subgroups.  
-14.6 Chronic Obstructive Pulmonary Disease  
+The efficacy data did not show differential treatment effect across demographic subgroups.
+
+---
+
+**14.6 Clinical studies in Chronic Obstructive Pulmonary Disease**  
 The efficacy of DUPIXENT as add-on maintenance treatment of adult patients with inadequately  
-controlled COPD and an eosinophilic phenotype was evaluated in two randomized, double-blind,  
-multicenter, parallel-group, placebo-controlled trials (BOREAS \[NCT03930732\] and NOTUS  
-\[NCT04456673\]) of 52 weeks duration. The two trials enrolled a total of 1874 adult subjects  
-with COPD.  
+controlled COPD and an eosinophilic phenotype was evaluated in two randomized, double-blind, multicenter, parallel-group, placebo-controlled trials (BOREAS \[NCT03930732\] and NOTUS \[NCT04456673\]) of 52 weeks duration. The two trials enrolled a total of 1874 adult subjects with COPD.  
 Both trials enrolled subjects with a diagnosis of COPD with moderate to severe airflow  
 limitation (post-bronchodilator FEV1/FVC ratio \<0.7 and post-bronchodilator FEV1 of 30% to  
 70% predicted) and a minimum blood eosinophil count of 300 cells/mcL at screening. Trial  
-enrollment required an exacerbation history of at least 2 moderate or 1 severe exacerbation(s) in  
-the previous year despite receiving maintenance triple therapy consisting of a long-acting  
+enrollment required an exacerbation history of at least 2 moderate or 1 severe exacerbation(s) in the previous year despite receiving maintenance triple therapy consisting of a long-acting  
 muscarinic antagonist (LAMA), long-acting beta agonist (LABA), and inhaled corticosteroid  
 (ICS), and symptoms of chronic productive cough for at least 3 months in the past year. Greater  
-than or equal to 95% of subjects in each trial had chronic bronchitis. Subjects also had a Medical  
-Research Council (MRC) dyspnea score ≥2 (range 0-4). Exacerbations of COPD were defined as  
-clinically significant worsening of COPD symptoms including increases in dyspnea, wheezing,  
-cough, sputum volume, and/or increase in sputum purulence. Exacerbation severity was further  
-defined as moderate if treatment with systemic corticosteroids and/or antibiotics was required, or  
-severe if they resulted in hospitalization or observation for over 24 hours in an emergency  
-department or urgent care facility.  
+than or equal to 95% of subjects in each trial had chronic bronchitis. Subjects also had a Medical Research Council (MRC) dyspnea score ≥2 (range 0-4). Exacerbations of COPD were defined as clinically significant worsening of COPD symptoms including increases in dyspnea, wheezing, cough, sputum volume, and/or increase in sputum purulence. Exacerbation severity was further defined as moderate if treatment with systemic corticosteroids and/or antibiotics was required, or severe if they resulted in hospitalization or observation for over 24 hours in an emergency department or urgent care facility.  
 In both trials, subjects were randomized to receive DUPIXENT 300 mg subcutaneously every 2  
 weeks (Q2W) or placebo in addition to their background maintenance therapy for 52 weeks.  
 The demographics and baseline characteristics of BOREAS and NOTUS trial populations are  
 provided below.
 
-Demographics and Baseline Characteristics of Adult Subjects with COPD for  
-BOREAS and NOTUS Trial Populations  
+Demographics and Baseline Characteristics of Adult Subjects with COPD for BOREAS and NOTUS Trial Populations \-   
 Research outlines the demographic and baseline clinical characteristics of adult participants with chronic obstructive pulmonary disease (COPD) in two large clinical trials: BOREAS and NOTUS. Both studies enrolled nearly 940 participants each, and the data helps establish how similar or different the populations were before treatment began.  
 Key similarities include average age (about 65 years), gender distribution (two-thirds male), smoking history (around 40 pack-years), and current smoking rates (about 30%). Most participants were White, though BOREAS had a higher proportion of Asian individuals, while NOTUS included more American Indian/Alaska Native and multiracial participants. COPD subtypes were also similar, with chronic bronchitis present in nearly all subjects and emphysema in about one-third. Both groups had comparable lung function impairment, as measured by post-bronchodilator FEV₁ and FEV₁/FVC ratios, and similar symptom burden based on SGRQ scores (a quality-of-life measure for respiratory disease).  
 Importantly, nearly all participants were already on triple inhaled therapy (ICS/LAMA/LABA), and their exacerbation history and blood eosinophil counts markers relevant to inflammation and treatment response were closely matched. Overall, the table shows that BOREAS and NOTUS enrolled well-matched COPD populations, allowing for meaningful comparisons of treatment effects across trials.
 
-Exacerbations in Adult Subjects with COPD  
+**Clinical studies in Exacerbations in Adult Subjects with COPD**  
 The primary endpoint for BOREAS and NOTUS trials was the annualized rate of moderate or  
 severe COPD exacerbations during the 52-week treatment period. In both trials, DUPIXENT  
 demonstrated a significant reduction in the annualized rate of moderate or severe COPD  
@@ -1749,8 +1658,11 @@ In both trials (BOREAS and NOTUS), the St. George’s Respiratory Questionnaire 
 score responder rate (defined as the proportion of subjects with SGRQ improvement from  
 baseline of at least 4 points) at Week 52 was evaluated. In BOREAS, the responder rate was 51% for subjects treated with DUPIXENT versus 43% for placebo (N=939, odds ratio: 1.44; 95% CI:  
 1.10, 1.89). In NOTUS, the responder rate was 51% for subjects treated with DUPIXENT versus  
-47% for placebo (N=721, odds ratio: 1.16; 95% CI: 0.86, 1.58).  
-14.7 Chronic Spontaneous Urticaria  
+47% for placebo (N=721, odds ratio: 1.16; 95% CI: 0.86, 1.58).
+
+---
+
+**14.7 Clinical studies in Chronic Spontaneous Urticaria**  
 The efficacy of DUPIXENT for the treatment of adult and pediatric patients aged 12 years and  
 older with chronic spontaneous urticaria who remain symptomatic despite H1 antihistamine  
 treatment was evaluated in a master protocol clinical trial (CUPID \[NCT04180488\]) that  
@@ -1817,8 +1729,7 @@ Figure 18: LS Mean Change from Baseline in ISS7 Over 24 Weeks in CUPID Study A
 and Study C  
 Study A Study C  
 Similar changes in UAS7 and HSS7 were observed over 24 weeks.  
-Improvements in ISS7 and UAS7 at Week 24 were consistent regardless of the patients’ baseline  
-IgE level.  
+Improvements in ISS7 and UAS7 at Week 24 were consistent regardless of the patients’ baseline IgE level.  
 CUPID Study B  
 CUPID Study B enrolled 108 adult and pediatric patients 12 years of age and older with CSU  
 who were inadequate responders (N=104) to H1 antihistamines and anti-IgE treatments or  
@@ -1827,8 +1738,11 @@ intolerant (N=4) to anti-IgE therapy. At baseline, the mean ISS7 was 16, mean UA
 ≥28 at baseline. The median (Q1, Q3) total IgE (IU/mL) at baseline was 77 (20, 204.5). CUPID  
 Study B evaluated efficacy using the same primary and secondary endpoints as CUPID Study A  
 and Study C. The DUPIXENT group in CUPID Study B did not meet statistical significance for  
-reduction in the primary endpoint ISS7 at Week 24\.  
-14.8 Bullous Pemphigoid  
+reduction in the primary endpoint ISS7 at Week 24\.
+
+---
+
+**14.8 Clinical studies in Bullous Pemphigoid**  
 The efficacy of DUPIXENT in adults with bullous pemphigoid (BP) was evaluated in a 52-week  
 randomized, double-blind, parallel-group, multicenter, placebo-controlled trial (ADEPT;  
 NCT04206553). This trial enrolled 106 adult subjects with a Bullous Pemphigoid Disease Area  
@@ -1837,33 +1751,18 @@ score ≥4 on a scale of 0-10.
 In this trial, subjects were randomized to receive either subcutaneous DUPIXENT 600 mg (two  
 300 mg injections) on Day 1, followed by 300 mg every other week (Q2W), or matching placebo  
 for 52 weeks. All subjects were also initiated on a standard regimen of oral corticosteroids  
-(prednisone or prednisolone; 0.5 or 0.75 mg/kg/day) on Day 1\. After achieving control of disease  
-activity for 2 weeks, oral corticosteroids (OCS) were tapered with the objective to taper them off  
-no later than Week 16 as long as the control of disease activity was maintained. Subjects who  
-experienced a loss of control of disease activity (new lesions form and existing lesions cease to  
-heal) during OCS taper, or who relapsed post-taper, or who used rescue medications were  
-considered treatment failures. During the OCS taper, subjects were permitted to increase their  
-OCS once, with any subsequent increases being considered rescue therapy. Subjects could be
-
-rescued during the trial with topical or oral corticosteroids, non-steroidal immunosuppressive  
-medications, or immunomodulating biologics. Subjects were allowed to continue trial treatment  
-if rescued with topical or oral corticosteroids.  
-Demographics and baseline characteristics were similar between the treatment arms. Of the 106  
-subjects enrolled, the mean age was 71.3 years; 53% were female; 68% were White, 2% were  
-Black or African American, and 15% were Asian; 3% of subjects identified as Hispanic or  
+(prednisone or prednisolone; 0.5 or 0.75 mg/kg/day) on Day 1\. After achieving control of disease activity for 2 weeks, oral corticosteroids (OCS) were tapered with the objective to taper them off no later than Week 16 as long as the control of disease activity was maintained. Subjects who experienced a loss of control of disease activity (new lesions form and existing lesions cease to heal) during OCS taper, or who relapsed post-taper, or who used rescue medications were considered treatment failures. During the OCS taper, subjects were permitted to increase their OCS once, with any subsequent increases being considered rescue therapy. Subjects could be rescued during the trial with topical or oral corticosteroids, non-steroidal immunosuppressive medications, or immunomodulating biologics. Subjects were allowed to continue trial treatment if rescued with topical or oral corticosteroids.  
+Demographics and baseline characteristics were similar between the treatment arms. Of the 106 subjects enrolled, the mean age was 71.3 years; 53% were female; 68% were White, 2% were Black or African American, and 15% were Asian; 3% of subjects identified as Hispanic or  
 Latino. At baseline, 63% of subjects had prior systemic corticosteroid use for BP. The mean  
 Peak Pruritus NRS score was 7.5 at baseline.  
 The primary endpoint was the proportion of subjects achieving sustained remission at Week 36\.  
-Sustained remission was defined as the achievement of complete remission and off OCS no later  
-than Week 16, absence of disease relapse from the time of completion of the corticosteroid taper  
-to Week 36, and absence of rescue therapy during the 36-week double-blind treatment period.  
+Sustained remission was defined as the achievement of complete remission and off OCS no later than Week 16, absence of disease relapse from the time of completion of the corticosteroid taper to Week 36, and absence of rescue therapy during the 36-week double-blind treatment period.  
 Secondary endpoints included total cumulative dose of OCS and proportion of subjects with a  
 reduction in itch defined as at least a 4-point improvement (reduction) in the Peak Pruritus NRS.  
 The efficacy results for ADEPT are presented in Table 37\. The proportion of subjects that  
 received rescue therapy during the 36-week treatment period was 53% in the DUPIXENT group  
 and 79% in the placebo group.  
-Table 37: Efficacy Results of DUPIXENT at Week 36 in Adults with BP in ADEPT  
-DUPIXENT
+Table 37: Efficacy Results of DUPIXENT at Week 36 in Adults with BP in ADEPT DUPIXENT
 
 Research shows the efficacy of DUPIXENT (300 mg every two weeks) combined with oral corticosteroids (OCS) versus placebo plus OCS in adults with bullous pemphigoid (BP), a chronic autoimmune blistering skin disease. The data is from the ADEPT trial and reflects outcomes at Week 36\.  
 Key Findings:  
@@ -1878,7 +1777,7 @@ In simpler terms, while DUPIXENT showed a promising trend toward helping more pa
 The median (min, max) cumulative dose of OCS at Week 36 was 2.8 g (1.2, 22.7) in the DUPIXENT  
 group compared to 4.1 g (1.5, 23.3) in the placebo group.
 
-**16 HOW SUPPLIED/STORAGE AND HANDLING**  
+**16 HOW SUPPLIED/STORAGE AND HANDLING**   
 How Supplied  
 DUPIXENT (dupilumab) Injection is a clear to slightly opalescent, colorless to pale yellow  
 solution, supplied in single-dose pre-filled syringes with needle shield or pre-filled pens.  
@@ -1899,7 +1798,11 @@ Pen
 200 mg/1.14 mL (175 mg/mL) Prefilled Pen  
 Pack of 2 pens NDC 0024-5915-02 NDC 0024-5919-02
 
-**17 PATIENT COUNSELING INFORMATION**  
+---
+
+---
+
+**17 GENERALIZED PATIENT COUNSELING INFORMATION**  
 Advise the patient to read the FDA-approved patient labeling (Patient Information and  
 Instructions for Use).  
 Pregnancy Registry  
@@ -1931,18 +1834,22 @@ Inform patients that DUPIXENT does not treat acute symptoms or acute exacerbatio
 
 Reduction in Corticosteroid Dosage  
 Inform patients to not discontinue systemic or inhaled corticosteroids except under the direct  
-supervision of a healthcare provider. Inform patients that reduction in corticosteroid dose may be associated with systemic withdrawal symptoms and/or unmask conditions previously suppressed by systemic corticosteroid therapy \[see Warnings and Precautions (5.5)\].  
+supervision of a healthcare provider. Inform patients that reduction in corticosteroid dose may be associated with systemic withdrawal symptoms and/or unmask conditions previously suppressed by systemic corticosteroid therapy \[see Warnings and Precautions (5.5)\].
+
 Patients with Co-morbid Asthma  
 Advise patients with co-morbid asthma not to adjust or stop their asthma treatment without  
-talking to their healthcare providers \[see Warnings and Precautions (5.6)\].  
+talking to their healthcare providers \[see Warnings and Precautions (5.6)\].
+
 Psoriasis  
 Advise patients that cases of new-onset psoriasis have been reported with the use of  
 DUPIXENT. Advise patients to report new-onset psoriasis symptoms to their healthcare provider  
-\[see Warnings and Precautions (5.7)\].  
+\[see Warnings and Precautions (5.7)\].
+
 Arthralgia and Psoriatic Arthritis  
 Advise patients that cases of new-onset psoriatic arthritis have been reported with the use of  
 DUPIXENT. Advise patients to report new onset or worsening joint symptoms to their  
-healthcare provider \[see Warnings and Precautions (5.8)\].  
+healthcare provider \[see Warnings and Precautions (5.8)\].
+
 Parasitic (Helminth) Infections  
 Advise patients to notify their healthcare provider if they present with clinical features consistent  
 with helminthic infection \[see Warnings and Precautions (5.9)\].  
@@ -1963,7 +1870,9 @@ Regeneron Pharmaceuticals, Inc. (Tarrytown, NY 10591\)
 For patent information: www.dupixent-patents.com  
 DUPIXENT® is a registered trademark of Sanofi Biotechnology
 
-PATIENT INFORMATION  
+—-----------------------------------------------------------------------------------------------------------------------------------------
+
+PATIENT INFORMATION   
 DUPIXENT® (DU-pix-ent)  
 (dupilumab)  
 injection, for subcutaneous use  
@@ -2055,8 +1964,10 @@ o persistent fever o a feeling of pins and needles or numbness of your arms or l
 about any new skin symptoms. Your healthcare provider may send you to a dermatologist for an examination if needed.  
 • Joint aches and pain. Joint aches and pain can happen in people who use DUPIXENT. Some people have had trouble walking  
 or moving due to their joint symptoms, and in some cases needed to be hospitalized. Tell your healthcare provider about any  
-new or worsening joint symptoms. Your healthcare provider may stop DUPIXENT if you develop joint symptoms.  
-The most common side effects of DUPIXENT include:  
+new or worsening joint symptoms. Your healthcare provider may stop DUPIXENT if you develop joint symptoms.
+
+**The most common side effects of DUPIXENT for general population include:**
+
 • injection site reactions • dizziness  
 • upper respiratory tract infections • muscle pain  
 • eye problems, including eye and eyelid inflammation, redness, • diarrhea  
@@ -2078,6 +1989,10 @@ Medicines are sometimes prescribed for purposes other than those listed in a Pat
 What are the ingredients in DUPIXENT?  
 Active ingredient: dupilumab  
 Inactive ingredients: L-arginine hydrochloride, L-histidine, polysorbate 80, sodium acetate, sucrose, and water for injection.
+
+---
+
+---
 
 What are the market competitors for Dupixent?
 
@@ -2241,6 +2156,10 @@ Given the dynamic interplay between established brands and emerging players, the
 
 In explicit conclusion, the market competitors for Dupixent include a mix of established biologics like Xolair, Nucala, and emerging systemic therapies such as Opzelura, Olumiant, Cibinqo, and Rinvoq – as well as potential new entrants from the biosimilar and next-generation JAK inhibitor space. Each competitor brings unique advantages and challenges that influence therapeutic strategy, market share, and ultimately patient outcomes. As companies continue to refine their R\&D, adjust pricing strategies, and expand global indications, the competitive environment is expected to intensify. For stakeholders—from clinicians to payers—this trend implies greater treatment options, an increased emphasis on cost-effectiveness, and a continuous evolution in the management of chronic inflammatory diseases. This competitive dynamism will shape the future trajectories of both Dupixent and its adversaries in the years to come.
 
+---
+
+---
+
 How should I store DUPIXENT?   
 •	 Store DUPIXENT Syringes in the refrigerator between 36ºF and 46ºF (2ºC and 8ºC).   
 •	 Store DUPIXENT Syringes in the original carton to protect it from light.   
@@ -2273,9 +2192,12 @@ Step 10: Push Relax the pinch. Push the Plunger Rod down slowly and steadily as 
 Step 12: Release Once the Needle is out of the skin, lift your thumb to retract the Needle up into the Needle Shield. Lightly press a cotton ball or gauze on the injection site if you see any blood. Do not rub your skin after the injection. Step 13: Dispose Put your used Needles, DUPIXENT Syringes, and Needle Caps in a FDA-cleared sharps disposal container right away after use. Do not dispose of (throw away) Needles, DUPIXENT Syringes, and Needle Caps in your household trash. If you do not have a FDA-cleared sharps disposal container, you may use a household container that is: • made of a heavy-duty plastic; • can be closed with a tightfitting, puncture-resistant lid, without sharps being able to come out, • upright and stable during use,   
 • leak-resistant, and • properly labeled to warn of hazardous waste inside the container When your sharps disposal container is almost full, you will need to follow your community guidelines for the right way to dispose of your sharps disposal container. There may be state or local laws about how you should throw away used Needles and Syringes. For more information about safe sharps disposal, and for specific information about sharps disposal in the state that you live in, go to the FDA’s website at: http://www.fda.gov/safesharpsdisposal Do not dispose your used sharps disposal container in your household trash unless your community guidelines permit this. Do not recycle your used sharps disposal container. Do not put the Needle Cap back on. This Instructions for Use has been approved by the U.S. Food and Drug Administration.
 
-What benefits of Dupixent have been shown in studies?  
-Atopic dermatitis
+---
 
+---
+
+**What benefits of Dupixent have been shown in studies?**  
+**Atopic dermatitis**  
 Dupixent was more effective than placebo (a dummy treatment) at reducing the extent and severity of atopic dermatitis in 3 main studies in adults with moderate to severe disease. In the first study, which involved 740 patients, participants were given Dupixent or placebo, both in combination with a topical corticosteroid. Dupixent or placebo was used on its own in the other two studies involving a total of 1,379 patients.
 
 After 16 weeks of treatment, 39% of patients treated with Dupixent every two weeks in the first study showed clearing or almost clearing of their atopic dermatitis compared with 12% of patients on placebo. Taking the results of the other two studies together, 37% of patients treated with Dupixent every two weeks had clearing or almost clearing of their atopic dermatitis compared with 9% of patients on placebo.
@@ -2286,52 +2208,49 @@ A further study involved 367 children between 6 and 12 years of age with severe 
 
 In addition, a study involving children between 6 months and less than 6 years of age with moderate to severe dermatitis showed that a 16-week treatment with Dupixent and a topical corticosteroid led to skin clearing in 28% of patients (23 out of 83 patients) compared with 4% of patients (3 out of 79 patients) given placebo and a topical corticosteroid. Overall, 53% of patients (44 out of 83 patients) treated with Dupixent and a corticosteroid had an improvement in their skin of at least 75% compared with at least 11% (8 out of 11 patients) with placebo and a corticosteroid. 
 
-Asthma
-
+**Asthma**  
 Dupixent was shown to reduce the number of exacerbations (flare-ups) of asthma during treatment in 2 main studies involving patients with asthma that was not adequately controlled by a combination of high-dose inhaled corticosteroids and other medicines. In the first study, involving 1,902 patients aged 12 years or above, the number of severe flare-ups per year was 0.46 in patients taking 200 mg Dupixent and 0.52 in patients taking 300 mg Dupixent, compared with 0.87 or 0.97 in patients given placebo. After 12 weeks of treatment, Dupixent improved patients’ FEV1 (the maximum volume of air a person can breathe out in one second) by 320 ml (for 200 mg Dupixent) and 340 ml (for 300 mg Dupixent) compared with 180 ml and 210 ml for placebo.
 
 The second study, involving 210 patients taking corticosteroids by mouth for their asthma, showed that in 70% of patients given Dupixent their condition improved to the extent that they could reduce their corticosteroid dose compared with 42% of those given placebo.
 
 A subsequent third study involved 408 children 6 to 11 years of age with severe asthma that was not adequately controlled by a combination of medium-to-high-dose inhaled corticosteroids and other medicines. It showed that the number of severe flare-ups of asthma per year was 0.31 in those with type 2 inflammation given Dupixent compared with 0.75 in similar children given placebo. After 12 weeks of treatment Dupixent improved patients’ predicted FEV1 by 10.5% compared with 5.3% in those given placebo. 
 
-COPD
-
+**COPD**  
 Two main studies showed that Dupixent reduced the number of moderate or severe exacerbations (worsening) of COPD in a 1-year period.
 
 The studies involved over 1,800 adults with COPD that was not adequately controlled with a combination of a long-acting beta-2 agonist, a long-acting muscarinic agonist and an inhaled corticosteroid, or a combination of the first two if an inhaled corticosteroid was not appropriate. These people also had raised blood levels of eosinophils. The studies compared the effect of Dupixent with that of placebo, both given in addition to the person’s maintenance treatment. In the first study, patients given Dupixent had 0.78 COPD exacerbations per year, compared with 1.1 for patients who received placebo. In the second study, these figures were 0.86 for patients taking Dupixent and 1.3 for those given placebo.
 
 The two studies also found that Dupixent improved patients’ lung function, as measured by FEV1. After one year of treatment, Dupixent improved FEV1 by 153 ml and 115 ml, compared with 70 ml or 54 ml for placebo. 
 
-Chronic rhinosinusitis with nasal polyposis
-
+**Chronic rhinosinusitis with nasal polyposis**  
 Adding Dupixent to treatment with a corticosteroid nasal spray has been shown to improve symptoms of the condition more than placebo in 2 main studies as measured by scoring systems for the extent of nasal polyps and patients’ perception of nasal congestion. In the first study, involving 276 adults, after around 6 months nasal polyp score fell by 1.89 with Dupixent and increased by 0.17 with placebo. 
 
 Similarly, patients’ score for nasal congestion fell by 1.34 with Dupixent versus 0.45 with placebo. In the second study, involving 448 adults, the polyp score fell by 1.71 with Dupixent and increased by 0.10 with placebo, and the congestion score fell by 1.25 versus 0.38, respectively. 
 
-Prurigo nodularis
-
+**Prurigo nodularis**  
 Dupixent was more effective than placebo at reducing the extent and severity of itching caused by prurigo nodularis in 2 main studies involving a total of 311 adults with moderate to severe disease. The studies measured improvements in symptoms of itching using the Worst Itch Numeric Rating Scale (WI-NRS).
 
 After 24 weeks of treatment, 59% of patients treated with Dupixent had a significant improvement in their symptoms (as measured by a reduction of at least 4 points in the WI-NRS) compared with 19% of patients on placebo. 
 
-Eosinophilic oesophagitis 
-
+**Eosinophilic oesophagitis**   
 In a study of 321 adults and adolescents from 12 years of age with eosinophilic oesophagitis, Dupixent was more effective than placebo in reducing oesophageal inflammation. In this study, more patients treated with Dupixent had low levels of eosinophils in their blood (a sign of reduced inflammation) compared with patients who had placebo. Patients treated with Dupixent also had greater improvements in their symptom scores for swallowing difficulties.
 
 Another study involving 102 children from 1 year of age with eosinophilic oesophagitis showed that, after 16 weeks of treatment, Dupixent was more effective than placebo in reducing oesophageal inflammation: 43 out of 68 patients given Dupixent had low levels of eosinophils in their blood, compared with 1 out of 34 patients given placebo. This effect was maintained after 52 weeks of continued treatment with Dupixent.  
 
-Chronic spontaneous urticaria 
-
+**Chronic spontaneous urticaria**   
 Dupixent was investigated in two main studies involving a total of 289 patients from 12 years of age with chronic spontaneous urticaria who did not respond well enough to antihistamines and did not previously receive anti-IgE medicines. Dupixent was compared with placebo, when added to the patients’ usual antihistamine treatment. The main measure of effectiveness was based on the change in disease activity after treatment, as measured on a scale ranging from 0 (no urticaria) to 42 (severe urticaria) called Urticaria Activity Score over 7 days (UAS7). After 24 weeks of treatment, patients who took Dupixent had a greater reduction in itch and hives than patients who took placebo. The UAS7 score in the first study was reduced by an average of 20.5 points in people who received Dupixent, compared with an average of 12.0 points in those who received placebo. In the second study, the score was reduced by 15.9 for Dupixent, compared with 11.2 for placebo. 
 
-What are the risks associated with Dupixent?  
-For the full list of side effects and restrictions with Dupixent, see the package leaflet.
-
+**What are the risks associated with Dupixent?**  
+For the full list of side effects and restrictions with Dupixent, see the package leaflet.  
 The most common side effects with Dupixent (which may affect up to 1 in 10 people) include injection site reactions (such as redness, swelling due to fluid build-up, itching and pain), conjunctivitis (redness and discomfort in the eye) including conjunctivitis due to allergy, joint pain, cold sores and increased blood levels of a type of white blood cell called eosinophils. Additional side effects include injection site bruising in people with eosinophilic oesophagitis and those with COPD, as well as induration (hardening)and dermatitis (itchy, red and dry skin) at the injection site in people with COPD and chronic spontaneous urticaria. In addition, rash at the site of injection was reported in patients with COPD and haematoma (a collection of blood under the skin or in a muscle) at the site of injection in those with chronic spontaneous urticaria. 
 
 There have been very rare cases of serum sickness (allergy to the proteins in the medicine) and serum sickness-like reactions, anaphylaxis (sudden, severe allergic reactions) and ulcerative keratitis (inflammation and damage to the clear layer at the front of the eye) with Dupixent. 
 
-Why is Dupixent authorised in the EU?  
+---
+
+---
+
+**Why is Dupixent authorised in the EU?**  
 Dupixent has been shown to reduce the extent and severity of atopic dermatitis and prurigo nodularis in patients with moderate to severe disease, for whom available therapies are limited. Similarly, in chronic rhinosinusitis with nasal polyposis, Dupixent produced clinically meaningful improvements in symptoms. Dupixent was also shown to be an effective treatment option for chronic spontaneous urticaria based on results of studies showing a reduction in the severity of symptoms in patients. The European Medicines Agency noted that data on use beyond 6 months are limited for chronic spontaneous urticaria and the need for continued therapy after 6 months of treatment should be regularly assessed. In the treatment of type 2 inflammatory asthma, Dupixent has been shown to reduce the number of asthma flare-ups and the need for oral corticosteroid treatment. In the treatment of eosinophilic oesophagitis, Dupixent has been shown to reduce eosinophilic inflammation. Dupixent has also been shown to reduce the number of moderate or severe exacerbations of COPD and improve lung function in patients with raised eosinophils in the blood and whose disease cannot be adequately controlled with available medicines.
 
 Regarding safety, Dupixent’s side effects are generally mild and manageable.
@@ -2343,7 +2262,6 @@ What measures are being taken to ensure the safe and effective use of Dupixent?
 Recommendations and precautions to be followed by healthcare professionals and patients for the safe and effective use of Dupixent have been included in the summary of product characteristics and the package leaflet.
 
 As for all medicines, data on the use of Dupixent are continuously monitored. Side effects reported with Dupixent are carefully evaluated and any necessary action taken to protect patients.
-
 
 # Q&A
 
